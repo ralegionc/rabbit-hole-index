@@ -1,0 +1,4 @@
+data/raw/wikimedia_cache/
+__pycache__/
+data/raw/gdelt_cache/
+*.log

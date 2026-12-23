@@ -1,0 +1,81 @@
+Moon landing conspiracy theories
+  wait 13
+Flat Earth
+Chemtrail conspiracy theory
+  wait 36
+QAnon
+Pizzagate conspiracy theory
+John F. Kennedy assassination conspiracy
+  wait 39
+9/11 conspiracy theories
+  wait 39
+Reptilian conspiracy theory
+  wait 48
+Paul is dead
+  wait 48
+New World Order conspiracy theory
+  wait 49
+Great Replacement conspiracy theory
+  wait 48
+Sandy Hook Elementary School shooting co
+  wait 49
+Dead Internet theory
+  wait 48
+Birds Aren't Real
+  wait 44
+MKUltra
+COINTELPRO
+  wait 37
+Tuskegee Syphilis Study
+Operation Northwoods
+  wait 39
+Gulf of Tonkin incident
+  wait 38
+Operation Paperclip
+COVID-19 lab leak theory
+Death of Jeffrey Epstein
+  wait 40
+Martin Luther King Jr. assassination con
+Havana syndrome
+David Grusch UFO whistleblower claims
+  wait 39
+Roswell incident
+Business Plot
+  wait 39
+Operation Mockingbird
+  wait 38
+Operation Cyclone
+Vaccines and autism
+Conspiracy theories about the death of D
+  wait 39
+Barack Obama citizenship conspiracy theo
+Post-election lawsuits related to the 20
+Springfield pet-eating hoax
+Shakespeare authorship question
+  wait 38
+Phantom time conspiracy theory
+Clinton body count conspiracy theory
+  wait 39
+PRISM
+  wait 38
+Watergate scandal
+Iran–Contra affair
+  wait 38
+Nayirah testimony
+Operation Denver
+Operation Sea-Spray
+  wait 39
+Volkswagen emissions scandal
+Operation Snow White
+  wait 38
+Pentagon Papers
+Facebook–Cambridge Analytica data scanda
+  wait 38
+Area 51
+  wait 37
+1953 Iranian coup d'état
+Katyn massacre
+Project SHAD
+  wait 37
+Operation Gladio
+done

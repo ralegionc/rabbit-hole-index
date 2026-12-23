@@ -1,0 +1,893 @@
+{
+ "n_spikes": 108,
+ "n_censored": 1,
+ "median_half_life_all": 1,
+ "share_gone_in_1_month": 83.2,
+ "groups": {
+  "true or partly true": {
+   "n": 47,
+   "median": 1,
+   "mean": 3.06
+  },
+  "no evidence or satire": {
+   "n": 40,
+   "median": 1.0,
+   "mean": 3.67
+  },
+  "unresolved": {
+   "n": 20,
+   "median": 1.0,
+   "mean": 1.85
+  }
+ },
+ "mannwhitney_true_vs_false": {
+  "U": 861.0,
+  "p": 0.296
+ },
+ "spikes": [
+  {
+   "case": "Moon landing hoax",
+   "verdict": "noevidence",
+   "month": "201907",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Moon landing hoax",
+   "verdict": "noevidence",
+   "month": "202604",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "QAnon",
+   "verdict": "noevidence",
+   "month": "201808",
+   "ratio": 347.9,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "QAnon",
+   "verdict": "noevidence",
+   "month": "202004",
+   "ratio": 7.2,
+   "half_life": 8,
+   "censored": false
+  },
+  {
+   "case": "QAnon",
+   "verdict": "noevidence",
+   "month": "202101",
+   "ratio": 4.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "QAnon",
+   "verdict": "noevidence",
+   "month": "202307",
+   "ratio": 4.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Pizzagate",
+   "verdict": "noevidence",
+   "month": "202004",
+   "ratio": 6.6,
+   "half_life": 7,
+   "censored": false
+  },
+  {
+   "case": "Pizzagate",
+   "verdict": "noevidence",
+   "month": "202602",
+   "ratio": 12.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "JFK assassination",
+   "verdict": "unresolved",
+   "month": "202301",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "201609",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "201809",
+   "ratio": 3.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "201909",
+   "ratio": 3.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "202109",
+   "ratio": 5.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "202309",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "9/11 inside job",
+   "verdict": "noevidence",
+   "month": "202609",
+   "ratio": 4.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "New World Order",
+   "verdict": "noevidence",
+   "month": "202004",
+   "ratio": 5.5,
+   "half_life": 4,
+   "censored": false
+  },
+  {
+   "case": "New World Order",
+   "verdict": "noevidence",
+   "month": "202601",
+   "ratio": 3.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Great Replacement",
+   "verdict": "noevidence",
+   "month": "201903",
+   "ratio": 81.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Great Replacement",
+   "verdict": "noevidence",
+   "month": "202104",
+   "ratio": 3.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Great Replacement",
+   "verdict": "noevidence",
+   "month": "202205",
+   "ratio": 14.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Great Replacement",
+   "verdict": "noevidence",
+   "month": "202312",
+   "ratio": 4.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Great Replacement",
+   "verdict": "noevidence",
+   "month": "202509",
+   "ratio": 6.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Sandy Hook hoax",
+   "verdict": "noevidence",
+   "month": "201612",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Sandy Hook hoax",
+   "verdict": "noevidence",
+   "month": "201706",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Sandy Hook hoax",
+   "verdict": "noevidence",
+   "month": "202208",
+   "ratio": 4.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Sandy Hook hoax",
+   "verdict": "noevidence",
+   "month": "202406",
+   "ratio": 4.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Dead Internet",
+   "verdict": "partly",
+   "month": "202403",
+   "ratio": 8.6,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "COINTELPRO",
+   "verdict": "documented",
+   "month": "201902",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "COINTELPRO",
+   "verdict": "documented",
+   "month": "202006",
+   "ratio": 5.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Tuskegee study",
+   "verdict": "documented",
+   "month": "202012",
+   "ratio": 4.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Northwoods",
+   "verdict": "documented",
+   "month": "201903",
+   "ratio": 4.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Northwoods",
+   "verdict": "documented",
+   "month": "201910",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Gulf of Tonkin",
+   "verdict": "documented",
+   "month": "201906",
+   "ratio": 5.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Paperclip",
+   "verdict": "documented",
+   "month": "202003",
+   "ratio": 4.5,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "COVID lab leak",
+   "verdict": "unresolved",
+   "month": "202112",
+   "ratio": 17.6,
+   "half_life": 5,
+   "censored": false
+  },
+  {
+   "case": "COVID lab leak",
+   "verdict": "unresolved",
+   "month": "202303",
+   "ratio": 3.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Epstein’s death",
+   "verdict": "unresolved",
+   "month": "202004",
+   "ratio": 4.1,
+   "half_life": 12,
+   "censored": false
+  },
+  {
+   "case": "Epstein’s death",
+   "verdict": "unresolved",
+   "month": "202401",
+   "ratio": 11.9,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Epstein’s death",
+   "verdict": "unresolved",
+   "month": "202507",
+   "ratio": 8.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Epstein’s death",
+   "verdict": "unresolved",
+   "month": "202602",
+   "ratio": 12.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202001",
+   "ratio": 4.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202101",
+   "ratio": 4.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202201",
+   "ratio": 3.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202301",
+   "ratio": 3.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202401",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "MLK assassination",
+   "verdict": "unresolved",
+   "month": "202501",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "201805",
+   "ratio": 7.4,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "201902",
+   "ratio": 4.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "202012",
+   "ratio": 7.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "202108",
+   "ratio": 52.4,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "202303",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "202404",
+   "ratio": 14.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Havana syndrome",
+   "verdict": "unresolved",
+   "month": "202603",
+   "ratio": 8.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "UFO crash retrieval",
+   "verdict": "noevidence",
+   "month": "202401",
+   "ratio": 4.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "UFO crash retrieval",
+   "verdict": "noevidence",
+   "month": "202610",
+   "ratio": 3.7,
+   "half_life": 0,
+   "censored": true
+  },
+  {
+   "case": "Roswell",
+   "verdict": "partly",
+   "month": "201907",
+   "ratio": 4.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Business Plot",
+   "verdict": "partly",
+   "month": "202101",
+   "ratio": 3.3,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Business Plot",
+   "verdict": "partly",
+   "month": "202212",
+   "ratio": 6.7,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Business Plot",
+   "verdict": "partly",
+   "month": "202502",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Business Plot",
+   "verdict": "partly",
+   "month": "202602",
+   "ratio": 3.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "CIA and the media",
+   "verdict": "partly",
+   "month": "201612",
+   "ratio": 4.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "CIA and the media",
+   "verdict": "partly",
+   "month": "201909",
+   "ratio": 3.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "CIA and the media",
+   "verdict": "partly",
+   "month": "202004",
+   "ratio": 11.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "US created al-Qaeda",
+   "verdict": "partly",
+   "month": "202108",
+   "ratio": 12.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Vaccines cause autism",
+   "verdict": "noevidence",
+   "month": "201910",
+   "ratio": 4.5,
+   "half_life": 3,
+   "censored": false
+  },
+  {
+   "case": "Vaccines cause autism",
+   "verdict": "noevidence",
+   "month": "202306",
+   "ratio": 3.6,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "201708",
+   "ratio": 3.9,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "201805",
+   "ratio": 5.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "202001",
+   "ratio": 3.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "202011",
+   "ratio": 5.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "202209",
+   "ratio": 15.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Princess Diana",
+   "verdict": "noevidence",
+   "month": "202311",
+   "ratio": 5.4,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Obama birthplace",
+   "verdict": "noevidence",
+   "month": "201609",
+   "ratio": 4.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "2020 election stolen",
+   "verdict": "noevidence",
+   "month": "202308",
+   "ratio": 3.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Shakespeare didn’t write it",
+   "verdict": "noevidence",
+   "month": "201704",
+   "ratio": 5.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Phantom time",
+   "verdict": "noevidence",
+   "month": "202307",
+   "ratio": 14.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Clinton body count",
+   "verdict": "noevidence",
+   "month": "201908",
+   "ratio": 41.7,
+   "half_life": 80,
+   "censored": false
+  },
+  {
+   "case": "Clinton body count",
+   "verdict": "noevidence",
+   "month": "202003",
+   "ratio": 4.4,
+   "half_life": 9,
+   "censored": false
+  },
+  {
+   "case": "Watergate",
+   "verdict": "documented",
+   "month": "201705",
+   "ratio": 3.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Watergate",
+   "verdict": "documented",
+   "month": "202206",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "201704",
+   "ratio": 4.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "201804",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "201812",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "201909",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "202203",
+   "ratio": 3.1,
+   "half_life": 2,
+   "censored": false
+  },
+  {
+   "case": "Nayirah testimony",
+   "verdict": "documented",
+   "month": "202310",
+   "ratio": 15.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "KGB’s AIDS hoax",
+   "verdict": "documented",
+   "month": "201712",
+   "ratio": 3.7,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "KGB’s AIDS hoax",
+   "verdict": "documented",
+   "month": "201908",
+   "ratio": 5.8,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "KGB’s AIDS hoax",
+   "verdict": "documented",
+   "month": "202211",
+   "ratio": 4.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "KGB’s AIDS hoax",
+   "verdict": "documented",
+   "month": "202404",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "KGB’s AIDS hoax",
+   "verdict": "documented",
+   "month": "202605",
+   "ratio": 3.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Sea-Spray",
+   "verdict": "documented",
+   "month": "201704",
+   "ratio": 6.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Sea-Spray",
+   "verdict": "documented",
+   "month": "201804",
+   "ratio": 6.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Sea-Spray",
+   "verdict": "documented",
+   "month": "201912",
+   "ratio": 16.9,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Sea-Spray",
+   "verdict": "documented",
+   "month": "202108",
+   "ratio": 3.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Sea-Spray",
+   "verdict": "documented",
+   "month": "202501",
+   "ratio": 9.5,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Snow White",
+   "verdict": "documented",
+   "month": "201802",
+   "ratio": 4.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Snow White",
+   "verdict": "documented",
+   "month": "202312",
+   "ratio": 4.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Operation Snow White",
+   "verdict": "documented",
+   "month": "202605",
+   "ratio": 3.1,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Pentagon Papers",
+   "verdict": "documented",
+   "month": "201801",
+   "ratio": 19.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Pentagon Papers",
+   "verdict": "documented",
+   "month": "202306",
+   "ratio": 4.2,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Cambridge Analytica",
+   "verdict": "documented",
+   "month": "201810",
+   "ratio": 5.9,
+   "half_life": 93,
+   "censored": false
+  },
+  {
+   "case": "Cambridge Analytica",
+   "verdict": "documented",
+   "month": "201908",
+   "ratio": 3.3,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Area 51",
+   "verdict": "partly",
+   "month": "201907",
+   "ratio": 22.0,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "1953 Iran coup",
+   "verdict": "documented",
+   "month": "202001",
+   "ratio": 10.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "1953 Iran coup",
+   "verdict": "documented",
+   "month": "202506",
+   "ratio": 7.6,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "1953 Iran coup",
+   "verdict": "documented",
+   "month": "202603",
+   "ratio": 12.4,
+   "half_life": 1,
+   "censored": false
+  },
+  {
+   "case": "Katyn massacre",
+   "verdict": "documented",
+   "month": "202204",
+   "ratio": 4.2,
+   "half_life": 1,
+   "censored": false
+  }
+ ]
+}

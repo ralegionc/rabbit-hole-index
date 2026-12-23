@@ -1,0 +1,1259 @@
+[
+ {
+  "title": "Moon landing conspiracy theories",
+  "name": "Moon landing hoax",
+  "verdict": "noevidence",
+  "since": "1976",
+  "claim": "The six Apollo landings (1969–72) were staged on a film set.",
+  "origin": "Bill Kaysing’s self-published book <i>We Never Went to the Moon</i> (1976).",
+  "for": "The photos show no stars, the flag seems to wave in a vacuum, and critics say the radiation belts around Earth would have killed the crew.",
+  "against": "Stars don’t show because the cameras were set for the bright lunar surface. The flag hung from a horizontal rod and only moved while being handled. The crews crossed the radiation belts in a few hours. Apollo also brought back 382 kg of rock that labs around the world have studied.",
+  "check": "The Soviet Union tracked the missions with its own equipment and had every reason to expose a fake, and it never did. Observatories in the US and France have bounced lasers off the reflectors the astronauts left behind for decades.",
+  "poll": {
+   "pct": 6,
+   "label": "6%",
+   "who": "of US adults said the landing was staged",
+   "src": "Gallup",
+   "year": 1999,
+   "url": "https://news.gallup.com/poll/1993/did-men-really-land-moon.aspx"
+  },
+  "sources": [
+   {
+    "label": "LRO photos of landing sites, 2011",
+    "url": "https://www.sciencedaily.com/releases/2011/09/110906135841.htm"
+   },
+   {
+    "label": "Lunar laser ranging",
+    "url": "https://eos.org/features/seeing-the-light"
+   }
+  ],
+  "spike": {
+   "month": "201907",
+   "text": "The 50th anniversary of Apollo 11.",
+   "url": null
+  }
+ },
+ {
+  "title": "Flat Earth",
+  "name": "Flat Earth",
+  "verdict": "noevidence",
+  "since": "1849",
+  "claim": "The Earth is a flat disc and the globe is a cover-up.",
+  "origin": "Samuel Rowbotham’s <i>Zetetic Astronomy</i>, first published in 1849. The modern revival grew on YouTube around 2015.",
+  "for": "The horizon looks flat to the eye, and believers say still water ‘finds its level’ instead of curving.",
+  "against": "Eratosthenes estimated the Earth’s circumference around 240 BC from shadow angles. Time zones, the way southern stars change as you travel, and round-the-world flights only work on a globe.",
+  "check": "Watch a ship sail away through a zoom lens and its hull disappears before its mast. The Earth’s shadow on the Moon during a lunar eclipse is always round. Neither needs any government source.",
+  "poll": {
+   "pct": 2,
+   "label": "2%",
+   "who": "of US adults said they have always believed the Earth is flat",
+   "src": "YouGov",
+   "year": 2018,
+   "url": "https://today.yougov.com/news/2018/04/02/most-flat-earthers-consider-themselves-religious"
+  }
+ },
+ {
+  "title": "Chemtrail conspiracy theory",
+  "name": "Chemtrails",
+  "verdict": "noevidence",
+  "since": "1996",
+  "claim": "Aircraft trails are chemicals sprayed in secret for weather or population control.",
+  "origin": "Spread in the late 1990s after a 1996 US Air Force paper speculated about weather modification by 2025, then through talk radio.",
+  "for": "Some trails vanish in seconds while others spread into haze. Cloud seeding is real, and weather-modification patents exist.",
+  "against": "Whether a contrail lingers depends on the humidity and temperature at cruising altitude. Contrails were studied during the Second World War, long before the theory existed. In a 2016 survey of 77 atmospheric scientists, 76 had found no evidence of secret spraying.",
+  "check": "Weather data predicts which days trails will linger, a method published back in 1953. Anyone can compare that forecast with the sky.",
+  "poll": {
+   "pct": 5,
+   "label": "5%",
+   "who": "of US voters said plane trails are secret government spraying",
+   "src": "Public Policy Polling",
+   "year": 2013,
+   "url": "https://www.nationalgeographic.com/history/article/130404-american-conspiracy-theories-polls-debunk"
+  },
+  "sources": [
+   {
+    "label": "Carnegie Science survey, 2016",
+    "url": "https://carnegiescience.edu/quantifying-expert-consensus-against-existence-secret-large-scale-atmospheric-spraying-program"
+   }
+  ]
+ },
+ {
+  "title": "QAnon",
+  "name": "QAnon",
+  "verdict": "noevidence",
+  "since": "2017",
+  "claim": "A Satan-worshipping cabal runs a child-trafficking ring, and Donald Trump is secretly fighting it.",
+  "origin": "Anonymous posts by ‘Q’ on 4chan beginning in October 2017, claiming high-level government clearance.",
+  "for": "Real cases like Jeffrey Epstein’s show that powerful people can be involved in abuse and get protection.",
+  "against": "Q made dated predictions, starting with Hillary Clinton’s arrest in the very first post, and none of them happened. The promised mass arrests (‘the Storm’) never came. Q went quiet in December 2020, apart from a brief return in 2022.",
+  "check": "Q’s posts are archived, so anyone can compare each dated prediction with what happened.",
+  "poll": {
+   "pct": 15,
+   "label": "15%",
+   "who": "of Americans agreed the government, media and finance are run by Satan-worshipping paedophiles",
+   "src": "PRRI",
+   "year": 2021,
+   "url": "https://www.prri.org/research/the-persistence-of-qanon-in-the-post-trump-era/"
+  },
+  "sources": [
+   {
+    "label": "Bellingcat QAnon timeline",
+    "url": "https://bellingcat.com/news/americas/2021/01/29/the-qanon-timeline"
+   }
+  ],
+  "spike": {
+   "month": "202101",
+   "text": "The 6 January Capitol attack, where QAnon followers were among the crowd.",
+   "url": null
+  }
+ },
+ {
+  "title": "Pizzagate conspiracy theory",
+  "name": "Pizzagate",
+  "verdict": "noevidence",
+  "since": "2016",
+  "claim": "A Washington DC pizzeria hid a child-trafficking ring tied to Democratic officials.",
+  "origin": "Readings of John Podesta’s emails after WikiLeaks published them in late 2016.",
+  "for": "Believers read food words in the emails, like ‘cheese pizza’, as code.",
+  "against": "On 4 December 2016 a man fired a rifle inside Comet Ping Pong to ‘self-investigate’ and found nothing. He was sentenced to four years in prison.",
+  "check": "The building has no basement, which anyone who visits can see. The man who stormed it with a gun was a believer, and he found no children and no hidden rooms.",
+  "poll": {
+   "pct": 38,
+   "label": "More than ⅓",
+   "who": "of US adults said the claims were definitely or probably true",
+   "src": "Economist/YouGov",
+   "year": 2016,
+   "url": "https://yougov.com/en-us/articles/17286-belief-conspiracies-largely-depends-political-iden"
+  },
+  "sources": [
+   {
+    "label": "Gunman sentenced, 2017",
+    "url": "https://wtop.com/dc/2017/06/pizzagate-gunman-edgar-welch-comet-ping-pong-sentenced"
+   }
+  ],
+  "spike": {
+   "month": "202007",
+   "text": "The theory resurfaced on TikTok in June–July 2020, helped by rumours about Justin Bieber.",
+   "url": "https://www.thedailybeast.com/tiktok-teens-are-obsessed-with-pizzagate"
+  }
+ },
+ {
+  "title": "John F. Kennedy assassination conspiracy theories",
+  "name": "JFK assassination",
+  "verdict": "unresolved",
+  "since": "1963",
+  "claim": "Lee Harvey Oswald did not act alone; the CIA, the Mafia or others were involved.",
+  "origin": "Doubts began almost immediately after 22 November 1963 and grew after the Warren Report in 1964.",
+  "for": "A 1979 House committee called a conspiracy ‘probable’. The CIA withheld what it knew about Oswald from the Warren Commission, and the agency’s own chief historian later called this a ‘benign cover-up’. Records stayed sealed for decades.",
+  "against": "The rifle, bullets and photos trace back to Oswald. The House committee’s key acoustic evidence was discredited by the National Academy of Sciences in 1982. Large records releases in 2017 and 2025 named no second gunman.",
+  "check": "The Zapruder film was shot by a private citizen, and anyone can study it frame by frame. Independent researchers have also gone through every records release line by line.",
+  "poll": {
+   "pct": 65,
+   "label": "65%",
+   "who": "of US adults said others were involved",
+   "src": "Gallup",
+   "year": 2023,
+   "url": "https://news.gallup.com/poll/514310/decades-later-americans-doubt-lone-gunman-killed-jfk.aspx"
+  },
+  "sources": [
+   {
+    "label": "Politico on the CIA ‘benign cover-up’ (via Fox)",
+    "url": "https://www.foxnews.com/politics/declassified-cia-report-concluded-director-led-cover-up-of-kennedy-assassination-investigation.amp"
+   },
+   {
+    "label": "National Academy of Sciences acoustics report",
+    "url": "https://www.nap.edu/catalog/10264.html"
+   }
+  ]
+ },
+ {
+  "title": "9/11 conspiracy theories",
+  "name": "9/11 inside job",
+  "verdict": "unresolved",
+  "since": "2001",
+  "claim": "The September 11 attacks were planned or allowed by the US government, and the towers were demolished.",
+  "origin": "Circulated online soon after 2001. The film <i>Loose Change</i> (2005) gave the movement its biggest audience.",
+  "for": "Officials missed warnings and hid things. The President was told in August 2001 that bin Laden was “determined to strike in US”. As many as 60 CIA staff read cables about two future hijackers, but the FBI wasn’t properly told they had entered the US. Military and aviation officials gave the 9/11 Commission an untrue account of their response, and it considered asking for a criminal investigation. Twenty-eight pages about Saudi links stayed secret until 2016. In 2025 a US judge found reasonable evidence that two men working for Saudi Arabia had helped hijackers. WTC 7 fell without being hit by a plane, and NIST accepted that part of it was in free fall for about 2.25 seconds.",
+  "against": "All of this points to failure, cover-up and possible foreign help. None of it shows that the US government planned the attacks. NIST found that fire made WTC 7’s inner columns fail first, so the outer shell briefly fell with almost nothing holding it up. No evidence of planted explosives was found. Saudi Arabia denies helping, and the 2025 ruling lets the case go ahead without deciding it.",
+  "check": "Al-Qaeda claimed the attacks itself. Bin Laden took responsibility on video in 2004, and the plot’s planner, Khalid Sheikh Mohammed, described it in detail.",
+  "poll": {
+   "pct": 36,
+   "label": "36%",
+   "who": "of US adults suspected officials helped or knowingly let it happen",
+   "src": "Scripps Howard / Ohio University",
+   "year": 2006,
+   "url": "https://www.nbcnews.com/news/amp/wbna14723997"
+  },
+  "sources": [
+   {
+    "label": "NIST on WTC 7",
+    "url": "https://nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+   },
+   {
+    "label": "The 28 pages released",
+    "url": "https://www.cbsnews.com/baltimore/news/secret-chapter-of-911-inquiry-released-after-13-year-wait/"
+   },
+   {
+    "label": "Bin Laden 2004 tape",
+    "url": "https://www.upi.com/Archives/2004/10/29/New-bin-Laden-tape-aired/2711099022400/"
+   },
+   {
+    "label": "CIA’s own review, 2007",
+    "url": "https://www.nbcnews.com/news/amp/wbna20378187"
+   },
+   {
+    "label": "Commission weighed a criminal referral",
+    "url": "https://www.jurist.org/news/2006/08/911-panel-weighed-asking-doj-to-probe"
+   },
+   {
+    "label": "Saudi lawsuit ruling, 2025",
+    "url": "https://www.cnn.com/2025/08/28/politics/lawsuit-continues-families-911-victims-saudi-arabia-hijackers"
+   }
+  ],
+  "spike": {
+   "month": "202109",
+   "text": "The 20th anniversary of the attacks.",
+   "url": null
+  },
+  "study_verdict": "noevidence",
+  "label_note": "“Unresolved” is the project owner’s call. Open questions remain about what officials knew and hid, and about Saudi help. No direct evidence has been found that the US government planned the attacks or demolished the towers."
+ },
+ {
+  "title": "Reptilian conspiracy theory",
+  "name": "Reptilians",
+  "verdict": "noevidence",
+  "since": "1999",
+  "claim": "Shape-shifting reptilian aliens disguised as humans control the world.",
+  "origin": "David Icke’s book <i>The Biggest Secret</i> (1999).",
+  "for": "Believers share video clips of celebrities’ eyes or skin that seem to ‘glitch’.",
+  "against": "Those clips are video compression and lighting artefacts. No physical evidence has ever been produced.",
+  "check": "Download the original high-quality versions of the ‘glitch’ videos and the effect disappears.",
+  "poll": {
+   "pct": 4,
+   "label": "4%",
+   "who": "of US voters said reptilian shape-shifters run the world",
+   "src": "Public Policy Polling",
+   "year": 2013,
+   "url": "https://www.nationalgeographic.com/history/article/130404-american-conspiracy-theories-polls-debunk"
+  }
+ },
+ {
+  "title": "Paul is dead",
+  "name": "Paul is dead",
+  "verdict": "noevidence",
+  "since": "1969",
+  "claim": "Paul McCartney died in 1966 and was replaced by a lookalike.",
+  "origin": "A US college newspaper article and a call to a Detroit radio station in October 1969 started a hunt for ‘clues’ on Beatles albums, like the barefoot Paul on the <i>Abbey Road</i> cover.",
+  "for": "Fans pointed to album artwork and lyrics played backwards.",
+  "against": "Clues like these can be found in almost anything when you go looking. McCartney told <i>Life</i> magazine in November 1969 that he was still alive.",
+  "check": "His continuous public life, voice and songwriting for nearly 60 years since.",
+  "sources": [
+   {
+    "label": "Life magazine interview, 1969",
+    "url": "https://www.the-paulmccartney-project.com/interview/the-case-of-the-mising-beatles-paul-is-still-with-us/"
+   }
+  ]
+ },
+ {
+  "title": "New World Order conspiracy theory",
+  "name": "New World Order",
+  "verdict": "noevidence",
+  "since": "1990s",
+  "claim": "A secret elite is building an authoritarian world government.",
+  "origin": "Older ideas took this name after George H. W. Bush’s 1990 ‘new world order’ speech and Pat Robertson’s 1991 book of the same title.",
+  "for": "Elite forums like the Bilderberg meetings and Davos do meet privately, and global institutions have grown.",
+  "against": "Those groups can’t make countries obey them, and nations keep going to war and breaking treaties. Massive leaks like WikiLeaks and the Snowden files showed no such plan. Historians note the theory often recycles older antisemitic tropes.",
+  "check": "Leaked diplomatic cables show governments competing and distrusting each other, not coordinating.",
+  "poll": {
+   "pct": 28,
+   "label": "28%",
+   "who": "of US voters said a globalist elite is conspiring to rule the world",
+   "src": "Public Policy Polling",
+   "year": 2013,
+   "url": "https://www.nationalgeographic.com/history/article/130404-american-conspiracy-theories-polls-debunk"
+  }
+ },
+ {
+  "title": "Great Replacement conspiracy theory",
+  "name": "Great Replacement",
+  "verdict": "noevidence",
+  "since": "2011",
+  "claim": "Elites are deliberately replacing white populations with immigrants.",
+  "origin": "French writer Renaud Camus’s book <i>Le Grand Remplacement</i> (2011).",
+  "for": "Demographic change is real and measurable, and politicians do talk about how it affects elections.",
+  "against": "The change comes from birth rates, economics and wars, which nobody coordinates. Immigration policy is fought over publicly, often with tighter limits as the outcome. The idea is cited in the manifestos of the Christchurch (2019), El Paso (2019) and Buffalo (2022) mass shooters.",
+  "check": "National census and migration statistics, published in many countries, show the causes.",
+  "poll": {
+   "pct": 33,
+   "label": "About 1 in 3",
+   "who": "US adults believed a replacement effort is under way for electoral gain",
+   "src": "AP-NORC",
+   "year": 2021,
+   "url": "https://apnorc.org/?p=6422"
+  },
+  "sources": [
+   {
+    "label": "ADL on the Buffalo manifesto",
+    "url": "https://www.adl.org/resources/blog/buffalo-shooters-manifesto-promotes-great-replacement-theory-antisemitism-and-previous-mass-shooters"
+   }
+  ],
+  "spike": {
+   "month": "202205",
+   "text": "The Buffalo supermarket shooting on 14 May 2022, whose gunman cited the theory.",
+   "url": "https://politifact.com/article/2022/may/16/what-great-replacement-theory-linked-buffalo-shoot/"
+  }
+ },
+ {
+  "title": "Sandy Hook Elementary School shooting conspiracy theories",
+  "name": "Sandy Hook hoax",
+  "verdict": "noevidence",
+  "since": "2012",
+  "claim": "The 2012 Sandy Hook school shooting, in which 20 children and 6 staff were killed, was staged with crisis actors.",
+  "origin": "Promoted heavily by Infowars host Alex Jones in the years after the shooting.",
+  "for": "Early news reports got details wrong, as they often do in breaking news, and believers read those errors as proof.",
+  "against": "Alex Jones himself acknowledged in court in 2022 that the shooting was real. Courts ordered him to pay the families more than $1.4 billion for defamation. Families were harassed for years.",
+  "check": "Death certificates, funerals and the families’ public testimony in court.",
+  "poll": {
+   "pct": 25,
+   "label": "25%",
+   "who": "of US adults said the truth about it was being hidden (a broader question)",
+   "src": "Fairleigh Dickinson PublicMind",
+   "year": 2013,
+   "url": "https://portal.fdu.edu/fdupoll-archive/160504"
+  },
+  "sources": [
+   {
+    "label": "Al Jazeera, 2022 verdict",
+    "url": "https://www.aljazeera.com/news/2022/10/12/jury-orders-alex-jones-to-pay-families-965m-for-sandy-hook-lies"
+   }
+  ]
+ },
+ {
+  "title": "Dead Internet theory",
+  "name": "Dead Internet",
+  "verdict": "partly",
+  "since": "2021",
+  "claim": "Most of the internet has been bots and generated content since about 2016, and real people are a shrinking minority.",
+  "origin": "A 2021 post on a small online forum, which then spread widely.",
+  "for": "Security firm Imperva estimated bots made up about half of all web traffic in 2023. AI-written content has spread fast since.",
+  "against": "Bot traffic is not proof of a coordinated plot. Human activity on major platforms is still measurable and large.",
+  "check": "Bot-traffic reports from private security companies, not governments.",
+  "sources": [
+   {
+    "label": "Imperva/Thales bot report, 2024",
+    "url": "https://www.thalesgroup.com/en/worldwide/security/press_release/bots-now-make-nearly-half-all-internet-traffic-globally"
+   }
+  ]
+ },
+ {
+  "title": "Birds Aren't Real",
+  "name": "Birds Aren't Real",
+  "verdict": "satire",
+  "since": "2017",
+  "claim": "Every bird was killed by the US government and replaced with a surveillance drone.",
+  "origin": "Started as a joke by Peter McIndoe in Memphis in January 2017.",
+  "for": "Nothing. It was satire from the start.",
+  "against": "McIndoe confirmed in 2021 that it was satire, meant to show how conspiracy movements form. Some followers took it seriously anyway.",
+  "sources": [
+   {
+    "label": "CBS 60 Minutes",
+    "url": "https://www.cbsnews.com/amp/news/birds-arent-real-origin-60-minutes-2022-05-01/"
+   }
+  ]
+ },
+ {
+  "title": "MKUltra",
+  "name": "MKUltra",
+  "verdict": "documented",
+  "since": "1953",
+  "claim": "The CIA ran secret mind-control experiments on people who didn’t know they were being tested.",
+  "origin": "Ran from 1953 to 1973, including dosing unwitting people with LSD.",
+  "for": "CIA director Richard Helms ordered the files destroyed in 1973. Seven boxes of mostly financial records survived because they were misfiled, and they were found in 1977.",
+  "against": "The program was real, but ‘mind control’ largely failed on its own terms.",
+  "exposed": {
+   "start": 1953,
+   "year": 1975,
+   "how": "Press reports on CIA abuses led to the Rockefeller Commission and the Church Committee (1975). The surviving files turned up in 1977 and were laid out at a Senate hearing that August."
+  },
+  "sources": [
+   {
+    "label": "1977 Senate hearing record",
+    "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf"
+   },
+   {
+    "label": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/what-we-know-about-cias-midcentury-mind-control-project-180962836/"
+   }
+  ]
+ },
+ {
+  "title": "COINTELPRO",
+  "name": "COINTELPRO",
+  "verdict": "documented",
+  "since": "1956",
+  "claim": "The FBI secretly spied on and sabotaged American political groups.",
+  "origin": "Ran from 1956 to 1971 against civil-rights leaders, anti-war groups, the Black Panthers and others. It included an anonymous letter urging Martin Luther King Jr. to kill himself.",
+  "for": "Confirmed by the FBI’s own files and by the Senate’s Church Committee (1975–76).",
+  "against": "Nothing serious. The FBI’s own documents prove it.",
+  "exposed": {
+   "start": 1956,
+   "year": 1971,
+   "how": "Activists broke into an FBI field office in Media, Pennsylvania, on 8 March 1971 and mailed the stolen files to newspapers."
+  },
+  "sources": [
+   {
+    "label": "The burglary that exposed it",
+    "url": "https://billmoyers.com/story/the-burglary-that-exposed-cointelpro/"
+   }
+  ]
+ },
+ {
+  "title": "Tuskegee Syphilis Study",
+  "name": "Tuskegee study",
+  "verdict": "documented",
+  "since": "1932",
+  "claim": "The US government left Black men with syphilis untreated in order to study the disease.",
+  "origin": "The US Public Health Service followed about 600 Black men in Alabama from 1932 to 1972 and withheld penicillin even after it became the standard cure in the 1940s.",
+  "for": "Documented in the government’s own records. President Clinton formally apologised in 1997.",
+  "against": "Nothing serious. The study is fully documented.",
+  "exposed": {
+   "start": 1932,
+   "year": 1972,
+   "how": "Health Service employee Peter Buxtun complained internally for years, then took it to the press. An Associated Press story ended the study in 1972."
+  },
+  "sources": [
+   {
+    "label": "CDC museum",
+    "url": "https://www.cdc.gov/museum/online/story-of-cdc/tuskegee"
+   }
+  ],
+  "spike": {
+   "month": "202012",
+   "text": "US COVID-19 vaccinations began, and the study came up in coverage of vaccine distrust.",
+   "url": null
+  }
+ },
+ {
+  "title": "Operation Northwoods",
+  "name": "Operation Northwoods",
+  "verdict": "documented",
+  "since": "1962",
+  "claim": "US military leaders planned fake attacks on Americans to justify a war with Cuba.",
+  "origin": "A 1962 proposal signed by the Joint Chiefs of Staff, including staged hijackings and bombings to be blamed on Cuba.",
+  "for": "The signed document is public.",
+  "against": "The Kennedy administration rejected it, and it was never carried out.",
+  "exposed": {
+   "start": 1962,
+   "year": 1997,
+   "how": "Declassified by the JFK Assassination Records Review Board, 35 years later."
+  },
+  "sources": [
+   {
+    "label": "Mary Ferrell Foundation",
+    "url": "https://maryferrell.org/pages/Operation_Northwoods.html"
+   }
+  ]
+ },
+ {
+  "title": "Gulf of Tonkin incident",
+  "name": "Gulf of Tonkin",
+  "verdict": "documented",
+  "since": "1964",
+  "claim": "The second North Vietnamese attack used to escalate the Vietnam War never happened.",
+  "origin": "Reported attacks on US destroyers on 2 and 4 August 1964 led Congress to pass the Gulf of Tonkin Resolution three days later.",
+  "for": "An NSA history concluded the 4 August attack did not occur and that the intelligence had been mishandled.",
+  "against": "The 2 August clash was real.",
+  "exposed": {
+   "start": 1964,
+   "year": 2005,
+   "how": "Doubts surfaced early, but the NSA’s own internal history confirming it was only declassified in 2005."
+  },
+  "sources": [
+   {
+    "label": "National Security Archive, 2005",
+    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm"
+   }
+  ],
+  "spike": {
+   "month": "201906",
+   "text": "Tankers were attacked in the Gulf of Oman, and ‘Gulf of Tonkin’ trended as people drew comparisons.",
+   "url": "https://en.wikipedia.org/wiki/June_2019_Gulf_of_Oman_incident"
+  }
+ },
+ {
+  "title": "Operation Paperclip",
+  "name": "Operation Paperclip",
+  "verdict": "documented",
+  "since": "1945",
+  "claim": "The US secretly brought in Nazi scientists and cleaned up their records.",
+  "origin": "From 1945 to 1959 more than 1,600 German scientists and engineers came to the US, Wernher von Braun among them.",
+  "for": "Declassified files show officials rewrote security reports to hide members’ Nazi pasts.",
+  "against": "The program itself was publicly known by the late 1940s. The cover-up was about the scientists’ pasts.",
+  "exposed": {
+   "start": 1945,
+   "year": 1985,
+   "how": "Journalist Linda Hunt’s 1985 investigation, built on records requests, exposed how the files had been whitewashed."
+  },
+  "sources": [
+   {
+    "label": "Linda Hunt’s reporting",
+    "url": "https://en.wikipedia.org/wiki/Linda_Hunt_(reporter)"
+   }
+  ],
+  "spike": {
+   "month": "202003",
+   "text": "The TV series <i>Hunters</i>, about Nazis hiding in 1970s America, premiered.",
+   "url": null
+  }
+ },
+ {
+  "title": "COVID-19 lab leak theory",
+  "name": "COVID lab leak",
+  "verdict": "unresolved",
+  "since": "2020",
+  "claim": "The COVID-19 virus escaped from the Wuhan Institute of Virology.",
+  "origin": "Raised in early 2020 because the outbreak began in the same city as a major lab studying bat coronaviruses.",
+  "for": "The lab did coronavirus research, some of it at low biosafety levels. The FBI (moderate confidence), the Energy Department and the CIA (low confidence) lean towards a lab origin. China has blocked independent access to early records.",
+  "against": "The earliest known cases cluster around the Huanan seafood market, and genetic studies published in 2022 point to animal spillover there. Other US agencies lean natural. No evidence has shown the lab had the virus before the outbreak.",
+  "check": "In its final report, the WHO’s expert group (SAGO) said the evidence it had favoured animal spillover, but that a lab leak could not be ruled out because China had not shared key data.",
+  "poll": {
+   "pct": 66,
+   "label": "66%",
+   "who": "of US adults said it definitely or probably came from a lab",
+   "src": "Economist/YouGov",
+   "year": 2023,
+   "url": "https://yougov.com/en-us/articles/45389-americans-believe-covid-origin-lab"
+  },
+  "sources": [
+   {
+    "label": "WHO expert group final report (AP)",
+    "url": "https://www.fox5dc.com/news/who-covid-origin-final-report"
+   }
+  ]
+ },
+ {
+  "title": "Death of Jeffrey Epstein",
+  "name": "Epstein’s death",
+  "verdict": "unresolved",
+  "since": "2019",
+  "claim": "Jeffrey Epstein was murdered in jail in August 2019 to protect powerful people.",
+  "origin": "Began the day he died, while awaiting trial on sex-trafficking charges and with famous associates.",
+  "for": "Guards skipped checks and falsified records, cameras failed, and he had been taken off suicide watch. A forensic pathologist hired by his brother said some injuries looked more like strangulation.",
+  "against": "The medical examiner ruled it suicide. The Justice Department’s Inspector General (2023) found serious negligence but no sign of murder. A 2025 Justice Department and FBI review reached the same conclusion.",
+  "check": "His real crimes and associates are documented in court records from his victims’ lawsuits.",
+  "poll": {
+   "pct": 34,
+   "label": "34%",
+   "who": "of US voters said he was murdered (33% said suicide)",
+   "src": "Emerson College",
+   "year": 2019,
+   "url": "https://m.washingtontimes.com/news/2019/aug/19/americans-see-something-fishy-epstein-death/"
+  },
+  "sources": [
+   {
+    "label": "DOJ Inspector General, 2023",
+    "url": "https://oig.justice.gov/sites/default/files/2023-06/6-27-2023_0.pdf"
+   },
+   {
+    "label": "NPR summary",
+    "url": "https://npr.org/2023/06/27/1184380805/jeffrey-epstein-suicide-department"
+   }
+  ],
+  "spike": {
+   "month": "202602",
+   "text": "The Justice Department began releasing about 3 million pages of Epstein files on 5 February 2026.",
+   "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+  }
+ },
+ {
+  "title": "Martin Luther King Jr. assassination conspiracy theories",
+  "name": "MLK assassination",
+  "verdict": "unresolved",
+  "since": "1968",
+  "claim": "James Earl Ray did not act alone in killing Martin Luther King Jr.; government agencies or others were involved.",
+  "origin": "Ray pleaded guilty in 1969, then withdrew his confession days later and spent the rest of his life saying he was framed.",
+  "for": "The FBI had already targeted King through COINTELPRO. In 1999 a civil jury in Memphis, in a case brought by the King family, found that King was killed by a conspiracy that included ‘governmental agencies’. His family believes Ray was innocent.",
+  "against": "The 1999 trial was largely uncontested, with little cross-examination. A Justice Department re-investigation in 2000 found no reliable evidence for the trial’s main claims. Ray’s fingerprints were on the rifle.",
+  "check": "The 1999 civil trial transcript is public, as are the FBI’s own COINTELPRO files on King.",
+  "sources": [
+   {
+    "label": "DOJ investigation, 2000",
+    "url": "https://www.justice.gov/crt/about/crm/mlk/part1.php"
+   }
+  ]
+ },
+ {
+  "title": "Havana syndrome",
+  "name": "Havana syndrome",
+  "verdict": "unresolved",
+  "since": "2016",
+  "claim": "A foreign power is attacking US diplomats and spies with a directed-energy weapon, and officials are playing it down.",
+  "origin": "US embassy staff in Havana reported strange sounds, headaches and dizziness starting in 2016. Reports later came from many countries.",
+  "for": "Victims’ symptoms were real and some were serious. In a January 2025 update, two US intelligence agencies shifted their view, and one said it is likely a foreign actor has such a weapon.",
+  "against": "Five other agencies still judge foreign involvement very unlikely. NIH brain scans in 2024 found no evidence of brain injury in most of the people tested.",
+  "check": "The 2024 NIH studies were peer-reviewed and published in a medical journal.",
+  "sources": [
+   {
+    "label": "NIH studies, 2024",
+    "url": "https://irp.nih.gov/news-and-events/in-the-news/irp-studies-find-severe-symptoms-of-havana-syndrome-but-no-evidence-of-mri"
+   },
+   {
+    "label": "Intelligence update, 2025",
+    "url": "https://www.washingtontimes.com/news/2025/jan/10/two-u-intelligence-agencies-alter-views-energy-wea/"
+   }
+  ],
+  "spike": {
+   "month": "202108",
+   "text": "A suspected case in Hanoi delayed Vice President Harris’s trip to Vietnam on 24 August.",
+   "url": "https://www.cbsnews.com/news/harris-vietnam-trip-anomalous-health-incident"
+  }
+ },
+ {
+  "title": "David Grusch UFO whistleblower claims",
+  "name": "UFO crash retrieval",
+  "verdict": "noevidence",
+  "since": "2023",
+  "claim": "The US secretly holds crashed alien craft and ‘non-human biologics’.",
+  "origin": "Former intelligence officer David Grusch told Congress under oath in July 2023.",
+  "for": "Grusch is a decorated veteran who testified under oath, and an Inspector General found his complaint ‘credible and urgent’. Governments really have hidden secret aircraft programs for decades.",
+  "against": "Grusch said his knowledge was secondhand. No craft, material or photograph has been made public. The Pentagon’s UFO office reported in 2024 that it found no evidence any program ever had alien technology.",
+  "check": "Leaks from other secret programs have usually come with documents, and this one hasn’t. That gap is what to watch.",
+  "poll": {
+   "pct": 68,
+   "label": "68%",
+   "who": "of US adults said the government knows more about UFOs than it says",
+   "src": "Gallup",
+   "year": 2019,
+   "url": "https://news.gallup.com/poll/266441/americans-skeptical-ufos-say-government-knows.aspx"
+  },
+  "sources": [
+   {
+    "label": "Pentagon UFO office report, 2024",
+    "url": "https://rollcall.com/2024/03/08/no-evidence-of-extraterrestrial-technology-report-finds/"
+   }
+  ],
+  "spike": {
+   "month": "202307",
+   "text": "Grusch testified to Congress on 26 July 2023.",
+   "url": null
+  }
+ },
+ {
+  "title": "Roswell incident",
+  "name": "Roswell",
+  "verdict": "partly",
+  "since": "1947",
+  "claim": "An alien spacecraft crashed near Roswell, New Mexico, in 1947 and the military covered it up.",
+  "origin": "On 8 July 1947 the Army announced it had recovered a ‘flying disc’, then said the next day it was a weather balloon.",
+  "for": "There was a cover-up. The weather-balloon story was false.",
+  "against": "In 1994 the US Air Force said the debris came from Project Mogul, a secret program flying microphone balloons to detect Soviet nuclear tests. The secret was real, but it wasn’t alien.",
+  "exposed": {
+   "start": 1947,
+   "year": 1994,
+   "how": "A congressional inquiry pushed the Air Force to search its records, and it named Project Mogul 47 years later."
+  },
+  "sources": [
+   {
+    "label": "US Air Force Roswell report",
+    "url": "https://www.af.mil/The-Roswell-Report/"
+   }
+  ]
+ },
+ {
+  "title": "Business Plot",
+  "name": "Business Plot",
+  "verdict": "partly",
+  "since": "1933",
+  "claim": "Wealthy businessmen plotted a coup against President Franklin Roosevelt.",
+  "origin": "Retired Marine general Smedley Butler testified in 1934 that he had been approached to lead a veterans’ army on Washington.",
+  "for": "A House committee said it had verified parts of Butler’s testimony.",
+  "against": "No one was charged. The men accused denied it, and historians still argue over how serious the plan was.",
+  "exposed": {
+   "start": 1933,
+   "year": 1934,
+   "how": "Butler came forward himself and testified to a House committee."
+  },
+  "sources": [
+   {
+    "label": "Saturday Evening Post",
+    "url": "https://www.saturdayeveningpost.com/2023/01/considering-history-the-1933-business-plot-to-overthrow-america/"
+   }
+  ]
+ },
+ {
+  "title": "Operation Mockingbird",
+  "name": "CIA and the media",
+  "verdict": "partly",
+  "since": "1950s",
+  "claim": "The CIA controls the American news media.",
+  "origin": "Tied to a 1960s operation and to later reports about CIA ties to journalists.",
+  "for": "The Church Committee (1976) confirmed the CIA had secret relationships with dozens of American journalists. In 1963 it wiretapped two reporters, revealed in the CIA’s ‘Family Jewels’ files.",
+  "against": "The evidence shows contacts, informants and some planted stories. It doesn’t show the CIA running American newsrooms.",
+  "exposed": {
+   "start": 1963,
+   "year": 1976,
+   "how": "Congressional investigations (Church Committee), followed by Carl Bernstein’s 1977 <i>Rolling Stone</i> report."
+  },
+  "sources": [
+   {
+    "label": "Carl Bernstein, 1977",
+    "url": "https://ia600409.us.archive.org/23/items/carl-bernstein-cia-and-the-media/Carl%20Bernstein%20CIA%20and%20the%20Media.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Operation Cyclone",
+  "name": "US created al-Qaeda",
+  "verdict": "partly",
+  "since": "1980s",
+  "claim": "The United States created al-Qaeda.",
+  "origin": "In the 1980s the CIA spent billions arming Afghan fighters against the Soviet invasion, mostly through Pakistan’s intelligence service.",
+  "for": "Al-Qaeda grew out of that war around 1988. US officials have openly said the US funded people it later fought.",
+  "against": "Investigations by journalists, including one who interviewed bin Laden, found no evidence the CIA funded or trained bin Laden or the Arab volunteers. Nothing shows the US ran al-Qaeda.",
+  "check": "This is blowback: a covert operation that comes back to hurt the country that ran it. It doesn’t change who carried out 9/11.",
+  "sources": [
+   {
+    "label": "FactCheck.org",
+    "url": "https://www.factcheck.org/2013/02/rand-pauls-bin-laden-claim-is-urban-myth/"
+   },
+   {
+    "label": "Peter Bergen",
+    "url": "https://www.peterbergen.com/bin-laden-cia-links-hogwash/"
+   }
+  ],
+  "spike": {
+   "month": "202108",
+   "text": "The Taliban took Kabul in August 2021.",
+   "url": null
+  }
+ },
+ {
+  "title": "Vaccines and autism",
+  "name": "Vaccines cause autism",
+  "verdict": "noevidence",
+  "since": "1998",
+  "claim": "Childhood vaccines, especially MMR, cause autism.",
+  "origin": "A 1998 <i>Lancet</i> paper by Andrew Wakefield on 12 children.",
+  "for": "Autism is often diagnosed around the age when children get vaccines, and many parents report seeing changes after a shot.",
+  "against": "The paper was retracted in 2010 for falsified data, and Wakefield lost his medical licence. A Danish study of about 650,000 children (2019) found no link. In November 2025 the CDC, at Health Secretary Robert F. Kennedy Jr.’s instruction, rewrote its web page to say a link hadn’t been ruled out, with no new evidence cited.",
+  "check": "The largest studies come from health registries outside the US, like Denmark’s, so the evidence doesn’t rely on the US government.",
+  "poll": {
+   "pct": 13,
+   "label": "13%",
+   "who": "of US adults said certain vaccines cause autism",
+   "src": "Gallup",
+   "year": 2024,
+   "url": "https://news.gallup.com/poll/648308/far-fewer-regard-childhood-vaccinations-important.aspx"
+  },
+  "sources": [
+   {
+    "label": "Danish study, 2019",
+    "url": "https://www.healio.com/news/primary-care/20190304/more-evidence-mmr-vaccine-does-not-cause-autism-even-in-atrisk-children"
+   },
+   {
+    "label": "CDC page change, 2025",
+    "url": "https://www.pbs.org/newshour/health/cdc-vaccine-safety-webpage-changed-to-contradict-scientific-conclusion-that-vaccines-dont-cause-autism"
+   }
+  ]
+ },
+ {
+  "title": "Conspiracy theories about the death of Diana, Princess of Wales",
+  "name": "Princess Diana",
+  "verdict": "noevidence",
+  "since": "1997",
+  "claim": "Diana was killed in 1997 on the orders of the royal family or British intelligence.",
+  "origin": "Pushed for years by Mohamed Al-Fayed, whose son died in the same crash.",
+  "for": "Diana had written that she feared a staged car accident. The crash happened in a Paris tunnel while paparazzi chased the car.",
+  "against": "A French investigation, a British police inquiry (2006) and a 2008 inquest jury found she died from the driver’s drunk, high-speed driving and the paparazzi chasing the car. No sign of a plot was found.",
+  "check": "The French investigation was separate from the British state and reached the same conclusion.",
+  "poll": {
+   "pct": 38,
+   "label": "38%",
+   "who": "of Britons said her death was not an accident",
+   "src": "YouGov (UK)",
+   "year": 2013,
+   "url": "https://yougov.co.uk/news/2013/09/17/38-brits-princess-dianas-death-was-not-accident"
+  },
+  "sources": [
+   {
+    "label": "NPR on the 2008 inquest",
+    "url": "https://www.npr.org/transcripts/89457912"
+   }
+  ],
+  "spike": {
+   "month": "202209",
+   "text": "Queen Elizabeth II died on 8 September 2022.",
+   "url": null
+  }
+ },
+ {
+  "title": "Barack Obama citizenship conspiracy theories",
+  "name": "Obama birthplace",
+  "verdict": "noevidence",
+  "since": "2008",
+  "claim": "Barack Obama was born in Kenya and was not eligible to be president.",
+  "origin": "Spread during the 2008 campaign and later promoted by Donald Trump.",
+  "for": "His father was Kenyan, and he spent part of his childhood in Indonesia.",
+  "against": "Hawaii released his birth certificate in 2008, and the long form in 2011. Trump himself said in 2016 that Obama was born in the US.",
+  "check": "Two Honolulu newspapers printed his birth announcement in August 1961. Those are private papers, not government records.",
+  "poll": {
+   "pct": 24,
+   "label": "24%",
+   "who": "of US voters said he was born outside the US",
+   "src": "Fox News",
+   "year": 2011,
+   "url": "https://www.foxnews.com/politics/fox-news-poll-24-percent-believe-obama-not-born-in-u-s"
+  },
+  "sources": [
+   {
+    "label": "PolitiFact timeline",
+    "url": "https://www.politifact.com/article/2011/apr/27/obama-birth-certificate-timeline/"
+   }
+  ],
+  "spike": {
+   "month": "201609",
+   "text": "Donald Trump acknowledged on 16 September 2016 that Obama was born in the US.",
+   "url": null
+  }
+ },
+ {
+  "title": "Post-election lawsuits related to the 2020 U.S. presidential election",
+  "name": "2020 election stolen",
+  "verdict": "noevidence",
+  "since": "2020",
+  "claim": "Widespread fraud stole the 2020 US presidential election from Donald Trump.",
+  "origin": "Claimed by Trump on election night, then through dozens of lawsuits and the ‘Stop the Steal’ movement.",
+  "for": "Pandemic rule changes greatly expanded mail voting, and isolated cases of fraud do happen.",
+  "against": "More than 60 lawsuits failed, many before judges Trump appointed. Trump’s own Attorney General, Bill Barr, told the AP on 1 December 2020 that there was no fraud on a scale that could change the result. Georgia hand-counted every paper ballot.",
+  "check": "An Arizona review hired by Republican state senators found Biden had won Maricopa County by 360 more votes than the official count.",
+  "poll": {
+   "pct": 38,
+   "label": "38%",
+   "who": "of US adults said Biden did not legitimately win",
+   "src": "CNN/SSRS",
+   "year": 2023,
+   "url": "https://www.aol.com/cnn-poll-percentage-republicans-think-100003530.html"
+  },
+  "sources": [
+   {
+    "label": "Barr, CBS News",
+    "url": "https://www.cbsnews.com/news/barr-no-election-fraud-evidence-doj"
+   },
+   {
+    "label": "Arizona review, NBC",
+    "url": "https://www.nbcnews.com/politics/politics-news/maricopa-county-draft-cyber-ninjas-election-review-says-biden-won-n1279997"
+   }
+  ]
+ },
+ {
+  "title": "Springfield pet-eating hoax",
+  "name": "Springfield pets",
+  "verdict": "noevidence",
+  "since": "2024",
+  "claim": "Haitian immigrants in Springfield, Ohio, were stealing and eating residents’ pets.",
+  "origin": "Social media posts in September 2024, repeated by JD Vance and then by Donald Trump in a presidential debate.",
+  "for": "Springfield’s fast-growing Haitian population had put real pressure on housing and services.",
+  "against": "Springfield police and the city manager said there were no credible reports. A viral photo shared with the claims was taken in Columbus, not Springfield. Ohio’s Republican governor said the claim was false.",
+  "check": "Local police records and the original video, both checkable by any reporter.",
+  "poll": {
+   "pct": 52,
+   "label": "52%",
+   "who": "of Trump supporters said it was true (national figure not published)",
+   "src": "YouGov",
+   "year": 2024,
+   "url": "https://digital-release.thehill.com/?p=4883582"
+  },
+  "sources": [
+   {
+    "label": "NBC News",
+    "url": "https://www.nbcnews.com/tech/misinformation/jd-vance-ohio-police-no-reports-haitian-immigrants-harming-pets-rcna170271"
+   }
+  ],
+  "spike": {
+   "month": "202409",
+   "text": "Donald Trump repeated the claim in the 10 September presidential debate.",
+   "url": "https://www.nbcnews.com/tech/misinformation/jd-vance-ohio-police-no-reports-haitian-immigrants-harming-pets-rcna170271"
+  }
+ },
+ {
+  "title": "Shakespeare authorship question",
+  "name": "Shakespeare didn’t write it",
+  "verdict": "noevidence",
+  "since": "1850s",
+  "claim": "Someone else, most often the Earl of Oxford, wrote Shakespeare’s plays.",
+  "origin": "Proposed in the 1850s. The Oxford theory dates from 1920.",
+  "for": "Few personal records of Shakespeare’s life survive, and the plays show knowledge of court life.",
+  "against": "His fellow writers, including Ben Jonson, credited him by name, and two actors he worked with published his collected plays in 1623. Oxford died in 1604, before several of the plays were written.",
+  "check": "The 1623 First Folio and his contemporaries’ letters, none of which rely on any government."
+ },
+ {
+  "title": "Phantom time conspiracy theory",
+  "name": "Phantom time",
+  "verdict": "noevidence",
+  "since": "1991",
+  "claim": "About 300 years, roughly AD 614 to 911, never happened and were invented by medieval rulers.",
+  "origin": "German writer Heribert Illig (1991).",
+  "for": "Few written sources survive from early medieval Europe.",
+  "against": "Eclipses recorded in ancient sources only match up with the standard dates. Tree-ring records and the histories of China’s Tang dynasty and the Islamic world cover the ‘missing’ years.",
+  "check": "Calculate where past eclipses fell and compare them with ancient records. Astronomers have done this, and the dates line up."
+ },
+ {
+  "title": "Clinton body count conspiracy theory",
+  "name": "Clinton body count",
+  "verdict": "noevidence",
+  "since": "1993",
+  "claim": "Bill and Hillary Clinton had dozens of associates killed.",
+  "origin": "A 1993 list started after White House lawyer Vince Foster’s death, then spread by the 1994 video <i>The Clinton Chronicles</i>.",
+  "for": "Some people connected to the Clintons have died, and powerful people do have long lists of associates.",
+  "against": "Five investigations ruled Foster’s death a suicide, including one by Ken Starr, an independent counsel who was otherwise investigating the Clintons. Lists like this rely on counting every death in a huge network of people.",
+  "check": "Ken Starr’s office was hostile to the Clintons and still ruled Foster’s death a suicide.",
+  "sources": [
+   {
+    "label": "Starr on Foster, 1997",
+    "url": "https://www.spokesman.com/stories/1997/jul/16/starr-says-foster-death-was-a-suicide/"
+   }
+  ]
+ },
+ {
+  "title": "PRISM",
+  "name": "NSA mass surveillance",
+  "verdict": "documented",
+  "since": "2007",
+  "claim": "The NSA was secretly collecting Americans’ phone records and internet data.",
+  "origin": "Programs including PRISM (from 2007) and bulk collection of phone records.",
+  "for": "In March 2013, the Director of National Intelligence told the Senate under oath that the NSA did ‘not wittingly’ collect data on millions of Americans. He later called it the ‘least untruthful’ answer he could give.",
+  "against": "Nothing serious. A federal appeals court ruled the phone-records program illegal in 2015.",
+  "exposed": {
+   "start": 2007,
+   "year": 2013,
+   "how": "NSA contractor Edward Snowden leaked documents to journalists in June 2013."
+  },
+  "sources": [
+   {
+    "label": "ACLU v. Clapper ruling",
+    "url": "https://www.aclu.org/press-releases/appeals-court-strikes-down-nsa-phone-spying-program-aclu-lawsuit"
+   },
+   {
+    "label": "PolitiFact on Clapper",
+    "url": "https://politifact.com/article/2014/mar/11/james-clappers-testimony-one-year-later/"
+   }
+  ]
+ },
+ {
+  "title": "Watergate scandal",
+  "name": "Watergate",
+  "verdict": "documented",
+  "since": "1972",
+  "claim": "President Nixon’s team broke into Democratic offices and the White House covered it up.",
+  "origin": "Burglars were arrested at the Watergate building on 17 June 1972.",
+  "for": "The President’s own tape recordings proved the cover-up. Nixon resigned in August 1974.",
+  "against": "Nothing serious.",
+  "exposed": {
+   "start": 1972,
+   "year": 1973,
+   "how": "<i>Washington Post</i> reporting helped by an FBI insider (‘Deep Throat’), Senate hearings in 1973, and the White House tapes."
+  },
+  "spike": {
+   "month": "201705",
+   "text": "President Trump fired FBI Director James Comey, prompting Watergate comparisons.",
+   "url": null
+  }
+ },
+ {
+  "title": "Iran–Contra affair",
+  "name": "Iran–Contra",
+  "verdict": "documented",
+  "since": "1985",
+  "claim": "US officials secretly sold weapons to Iran and used the money to fund rebels in Nicaragua, which Congress had banned.",
+  "origin": "Arranged in 1985–86 by members of President Reagan’s National Security Council.",
+  "for": "Officials shredded documents as the story broke. Fourteen people were charged.",
+  "against": "Nothing serious, though how much Reagan knew is still argued over.",
+  "exposed": {
+   "start": 1985,
+   "year": 1986,
+   "how": "A Lebanese magazine, <i>Ash-Shiraa</i>, published the arms deal in November 1986."
+  },
+  "sources": [
+   {
+    "label": "Miller Center",
+    "url": "https://millercenter.org/node/43291"
+   }
+  ]
+ },
+ {
+  "title": "Nayirah testimony",
+  "name": "Nayirah testimony",
+  "verdict": "documented",
+  "since": "1990",
+  "claim": "A key story used to build support for the 1991 Gulf War was staged.",
+  "origin": "In October 1990 a 15-year-old girl told members of Congress she saw Iraqi soldiers take babies from hospital incubators in Kuwait.",
+  "for": "She was the daughter of Kuwait’s ambassador to the US, and a PR firm hired for the Kuwaiti government had coached her. Investigators found no support for the story, and Amnesty International withdrew its own report of it.",
+  "against": "Nothing serious. Iraq’s invasion and occupation of Kuwait were real and brutal.",
+  "exposed": {
+   "start": 1990,
+   "year": 1992,
+   "how": "A <i>New York Times</i> opinion piece by publisher John MacArthur revealed who she was in January 1992."
+  },
+  "sources": [
+   {
+    "label": "Wikipedia overview",
+    "url": "https://en.wikipedia.org/wiki/Nayirah_testimony"
+   }
+  ]
+ },
+ {
+  "title": "Operation Denver",
+  "name": "KGB’s AIDS hoax",
+  "verdict": "documented",
+  "since": "1983",
+  "claim": "The Soviet KGB invented and spread the theory that the US created AIDS.",
+  "origin": "Began in 1983 with an anonymous letter in an Indian newspaper and spread through dozens of countries.",
+  "for": "Russia’s intelligence chief Yevgeny Primakov admitted in 1992 that his service had run it.",
+  "against": "Nothing serious. This is a real conspiracy whose product was a fake conspiracy theory.",
+  "exposed": {
+   "start": 1983,
+   "year": 1992,
+   "how": "Admitted by Russia’s own intelligence chief after the Soviet Union fell, and confirmed by former Soviet bloc archives."
+  },
+  "sources": [
+   {
+    "label": "CIA Studies in Intelligence",
+    "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+   }
+  ]
+ },
+ {
+  "title": "Operation Sea-Spray",
+  "name": "Operation Sea-Spray",
+  "verdict": "documented",
+  "since": "1950",
+  "claim": "The US Navy secretly sprayed bacteria over San Francisco.",
+  "origin": "In September 1950 the Navy sprayed bacteria from ships to test how a biological attack would spread through a city.",
+  "for": "Eleven patients at a Stanford hospital soon caught a rare infection from the same kind of bacteria, and one man, Edward Nevin, died. A court ruled the link to the test unproven.",
+  "against": "Whether the spraying caused the infections was never proven.",
+  "exposed": {
+   "start": 1950,
+   "year": 1977,
+   "how": "Confirmed at 1977 Senate hearings, where the Army disclosed 239 open-air germ tests between 1949 and 1969. This is a documented secret spraying program, but it was bacteria from ships, not plane trails."
+  },
+  "sources": [
+   {
+    "label": "Wikipedia overview",
+    "url": "https://en.wikipedia.org/wiki/Operation_Sea-Spray"
+   }
+  ]
+ },
+ {
+  "title": "Volkswagen emissions scandal",
+  "name": "Dieselgate",
+  "verdict": "documented",
+  "since": "2008",
+  "claim": "Volkswagen secretly rigged its diesel cars to cheat emissions tests.",
+  "origin": "Software in about 11 million cars sold from 2008 detected when a car was being tested and cut its emissions only then.",
+  "for": "VW pleaded guilty in the US in 2017 and paid $4.3 billion in US criminal and civil penalties. The scandal cost it tens of billions worldwide.",
+  "against": "Nothing serious.",
+  "exposed": {
+   "start": 2008,
+   "year": 2015,
+   "how": "University researchers testing cars on real roads in 2014 found emissions far above the legal limits. Regulators went public in September 2015."
+  },
+  "sources": [
+   {
+    "label": "VW guilty plea, 2017",
+    "url": "https://www.mprnews.org/story/2017/03/10/volkswagen-pleads-guilty-diesel-emissions-scandal"
+   }
+  ],
+  "spike": {
+   "month": "201509",
+   "text": "US regulators made the cheating public in September 2015.",
+   "url": null
+  }
+ },
+ {
+  "title": "Operation Snow White",
+  "name": "Operation Snow White",
+  "verdict": "documented",
+  "since": "1973",
+  "claim": "The Church of Scientology secretly infiltrated US government agencies.",
+  "origin": "In the 1970s Scientology members got jobs in the IRS, the Justice Department and other offices and stole thousands of documents.",
+  "for": "Eleven people were convicted, including founder L. Ron Hubbard’s wife, Mary Sue Hubbard.",
+  "against": "Nothing serious.",
+  "exposed": {
+   "start": 1973,
+   "year": 1977,
+   "how": "An FBI investigation led to raids on Scientology offices in Los Angeles and Washington on 8 July 1977."
+  },
+  "sources": [
+   {
+    "label": "Wikipedia overview",
+    "url": "https://en.wikipedia.org/wiki/Operation_Snow_White"
+   }
+  ]
+ },
+ {
+  "title": "Pentagon Papers",
+  "name": "Pentagon Papers",
+  "verdict": "documented",
+  "since": "1967",
+  "claim": "Several US administrations misled the public about the Vietnam War.",
+  "origin": "A secret Defense Department history of US involvement in Vietnam from 1945 to 1967.",
+  "for": "The study showed the war was secretly expanded, including bombing of Cambodia and Laos and coastal raids, while the public was told otherwise.",
+  "against": "Nothing serious. The Supreme Court allowed it to be published.",
+  "exposed": {
+   "start": 1967,
+   "year": 1971,
+   "how": "Military analyst Daniel Ellsberg leaked it to <i>The New York Times</i>, which began publishing it in June 1971."
+  },
+  "sources": [
+   {
+    "label": "NPR, full release 2011",
+    "url": "https://www.npr.org/2011/06/13/137150344/after-40-years-pentagon-papers-declassified-in-full"
+   }
+  ],
+  "spike": {
+   "month": "201801",
+   "text": "Steven Spielberg’s film <i>The Post</i> went into wide release.",
+   "url": null
+  }
+ },
+ {
+  "title": "Facebook–Cambridge Analytica data scandal",
+  "name": "Cambridge Analytica",
+  "verdict": "documented",
+  "since": "2014",
+  "claim": "A political consulting firm secretly harvested data on millions of Facebook users.",
+  "origin": "A personality-quiz app collected data on up to 87 million people, most of whom never used it.",
+  "for": "Facebook was fined $5 billion by the US Federal Trade Commission in 2019.",
+  "against": "How much the data actually swayed voters is still disputed.",
+  "exposed": {
+   "start": 2014,
+   "year": 2018,
+   "how": "A former employee, Christopher Wylie, went to journalists, and <i>The Guardian</i>, <i>The Observer</i> and <i>The New York Times</i> published in March 2018."
+  },
+  "sources": [
+   {
+    "label": "PBS on the FTC fine",
+    "url": "https://pbs.org/newshour/nation/ftc-fines-facebook-5-billion-for-privacy-violations-adds-oversight"
+   }
+  ],
+  "spike": {
+   "month": "201804",
+   "text": "Mark Zuckerberg testified to Congress.",
+   "url": null
+  }
+ },
+ {
+  "title": "Area 51",
+  "name": "Area 51",
+  "verdict": "partly",
+  "since": "1955",
+  "claim": "The US government hides a secret base in Nevada, and what it tests there includes alien technology.",
+  "origin": "The CIA chose the site in 1955 to test the U-2 spy plane. Alien stories took off after Bob Lazar’s 1989 TV interviews.",
+  "for": "The base was real and officially unacknowledged for decades. The CIA’s own history says U-2 test flights caused a big rise in UFO reports.",
+  "against": "The released history describes spy planes like the U-2, A-12 and F-117. It contains no evidence of alien craft. Most of the page views here are about the base, not the alien theory.",
+  "exposed": {
+   "start": 1955,
+   "year": 2013,
+   "how": "A researcher at the National Security Archive kept filing Freedom of Information requests until the CIA released its U-2 history with Area 51 named, in August 2013."
+  },
+  "sources": [
+   {
+    "label": "CBS News, 2013",
+    "url": "https://www.cbsnews.com/news/area-51s-existence-acknowledged-by-cia-in-declassified-documents"
+   }
+  ],
+  "spike": {
+   "month": "201907",
+   "text": "A joke Facebook event, ‘Storm Area 51’, went viral.",
+   "url": null
+  }
+ },
+ {
+  "title": "1953 Iranian coup d'état",
+  "name": "1953 Iran coup",
+  "verdict": "documented",
+  "since": "1953",
+  "claim": "The CIA and British intelligence overthrew Iran’s elected prime minister, Mohammad Mosaddegh.",
+  "origin": "Mosaddegh nationalised Iran’s British-run oil industry in 1951. He was overthrown in August 1953.",
+  "for": "A leaked internal CIA history described the operation in 2000. The CIA’s own documents, released in 2013, say the coup was carried out under CIA direction.",
+  "against": "Nothing serious. Iranian actors also played large parts, and Britain still won’t confirm its own role.",
+  "exposed": {
+   "start": 1953,
+   "year": 2000,
+   "how": "<i>The New York Times</i> published a leaked CIA history in 2000. The CIA’s first formal acknowledgment came with declassified documents in 2013, 60 years later."
+  },
+  "sources": [
+   {
+    "label": "National Security Archive",
+    "url": "https://nsarchive.gwu.edu/media/documents-detail-dias-role-1953-coup-iran"
+   },
+   {
+    "label": "NPR, 2013",
+    "url": "https://www.npr.org/2013/09/01/217976304/declassified-documents-reveal-cia-role-in-1953-iranian-coup"
+   }
+  ]
+ },
+ {
+  "title": "Katyn massacre",
+  "name": "Katyn massacre",
+  "verdict": "documented",
+  "since": "1940",
+  "claim": "The Soviet Union, not Nazi Germany, murdered more than 20,000 Polish officers and prisoners in 1940.",
+  "origin": "Germany found mass graves in the Katyn forest in 1943. Moscow blamed the Nazis.",
+  "for": "Soviet secret police (NKVD) records showed the killings were ordered and carried out by the USSR.",
+  "against": "Nothing serious, though official Russian sources have since tried to revive the old denial.",
+  "exposed": {
+   "start": 1940,
+   "year": 1990,
+   "how": "After nearly 50 years of official denial, the Soviet government admitted responsibility through the TASS news agency on 13 April 1990."
+  },
+  "sources": [
+   {
+    "label": "UPI, 1990",
+    "url": "https://www.upi.com/Archives/1990/04/13/Soviets-admit-apologize-for-Katyn-massacre/9889639979200/"
+   }
+  ]
+ },
+ {
+  "title": "Project SHAD",
+  "name": "Project SHAD",
+  "verdict": "documented",
+  "since": "1962",
+  "claim": "The US military exposed its own sailors to chemical and biological warfare agents in secret tests.",
+  "origin": "Shipboard tests between 1962 and 1973 involved about 5,800 service members, many of whom were never told.",
+  "for": "The Pentagon officially admitted in May 2002 that some tests used real agents, including nerve agents.",
+  "against": "A later study found no difference in death rates among those exposed. Veterans still dispute other health effects.",
+  "exposed": {
+   "start": 1962,
+   "year": 2002,
+   "how": "Reporters and veterans pressed for years. The Pentagon officially acknowledged the tests in May 2002."
+  },
+  "sources": [
+   {
+    "label": "CBS News",
+    "url": "https://www.cbsnews.com/news/nerve-gas-used-on-sailors-in-60s-tests"
+   }
+  ]
+ },
+ {
+  "title": "Operation Gladio",
+  "name": "Operation Gladio",
+  "verdict": "partly",
+  "since": "1956",
+  "claim": "NATO countries ran secret armed networks in Western Europe, some linked to terrorism.",
+  "origin": "‘Stay-behind’ networks were set up in the Cold War to resist a Soviet invasion. Italy’s was called Gladio.",
+  "for": "Italian Prime Minister Giulio Andreotti confirmed Gladio existed in October 1990, and other countries then admitted similar networks. The European Parliament condemned them that November.",
+  "against": "The networks were real. Claims that they ran a ‘strategy of tension’ with terror attacks are still disputed and only partly supported by Italian court cases.",
+  "exposed": {
+   "start": 1956,
+   "year": 1990,
+   "how": "An Italian judge investigating a 1972 bombing found documents, and Andreotti disclosed the network to parliament in 1990."
+  },
+  "sources": [
+   {
+    "label": "History News Network",
+    "url": "https://www.hnn.us/article/12253"
+   }
+  ]
+ }
+]

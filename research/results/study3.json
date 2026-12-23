@@ -1,0 +1,234 @@
+{
+ "n": 24,
+ "median": 18.5,
+ "q25": 4,
+ "q75": 40,
+ "min": 1,
+ "max": 58,
+ "within_5": 7,
+ "over_30": 10,
+ "by_route": {
+  "Leak or whistleblower": {
+   "n": 7,
+   "median": 6
+  },
+  "Journalists or researchers": {
+   "n": 7,
+   "median": 7
+  },
+  "Investigation": {
+   "n": 6,
+   "median": 24.5
+  },
+  "Admitted": {
+   "n": 2,
+   "median": 29.5
+  },
+  "Declassified": {
+   "n": 2,
+   "median": 38.0
+  }
+ },
+ "kruskal_routes": {
+  "H": 2.84,
+  "p": 0.585
+ },
+ "spearman_start_vs_years": {
+  "rho": -0.59,
+  "p": 0.002
+ },
+ "rows": [
+  {
+   "name": "Business Plot",
+   "start": 1933,
+   "out": 1934,
+   "years": 1,
+   "via": "Leak or whistleblower",
+   "verdict": "partly"
+  },
+  {
+   "name": "Watergate",
+   "start": 1972,
+   "out": 1973,
+   "years": 1,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "Iran–Contra",
+   "start": 1985,
+   "out": 1986,
+   "years": 1,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "Nayirah testimony",
+   "start": 1990,
+   "out": 1992,
+   "years": 2,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "Operation Snow White",
+   "start": 1973,
+   "out": 1977,
+   "years": 4,
+   "via": "Investigation",
+   "verdict": "documented"
+  },
+  {
+   "name": "Pentagon Papers",
+   "start": 1967,
+   "out": 1971,
+   "years": 4,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "Cambridge Analytica",
+   "start": 2014,
+   "out": 2018,
+   "years": 4,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "NSA mass surveillance",
+   "start": 2007,
+   "out": 2013,
+   "years": 6,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "Dieselgate",
+   "start": 2008,
+   "out": 2015,
+   "years": 7,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "KGB’s AIDS hoax",
+   "start": 1983,
+   "out": 1992,
+   "years": 9,
+   "via": "Admitted",
+   "verdict": "documented"
+  },
+  {
+   "name": "CIA and the media",
+   "start": 1963,
+   "out": 1976,
+   "years": 13,
+   "via": "Investigation",
+   "verdict": "partly"
+  },
+  {
+   "name": "COINTELPRO",
+   "start": 1956,
+   "out": 1971,
+   "years": 15,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "MKUltra",
+   "start": 1953,
+   "out": 1975,
+   "years": 22,
+   "via": "Investigation",
+   "verdict": "documented"
+  },
+  {
+   "name": "Operation Sea-Spray",
+   "start": 1950,
+   "out": 1977,
+   "years": 27,
+   "via": "Investigation",
+   "verdict": "documented"
+  },
+  {
+   "name": "Operation Gladio",
+   "start": 1956,
+   "out": 1990,
+   "years": 34,
+   "via": "Investigation",
+   "verdict": "partly"
+  },
+  {
+   "name": "Operation Northwoods",
+   "start": 1962,
+   "out": 1997,
+   "years": 35,
+   "via": "Declassified",
+   "verdict": "documented"
+  },
+  {
+   "name": "Tuskegee study",
+   "start": 1932,
+   "out": 1972,
+   "years": 40,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "Operation Paperclip",
+   "start": 1945,
+   "out": 1985,
+   "years": 40,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "Project SHAD",
+   "start": 1962,
+   "out": 2002,
+   "years": 40,
+   "via": "Journalists or researchers",
+   "verdict": "documented"
+  },
+  {
+   "name": "Gulf of Tonkin",
+   "start": 1964,
+   "out": 2005,
+   "years": 41,
+   "via": "Declassified",
+   "verdict": "documented"
+  },
+  {
+   "name": "Roswell",
+   "start": 1947,
+   "out": 1994,
+   "years": 47,
+   "via": "Investigation",
+   "verdict": "partly"
+  },
+  {
+   "name": "1953 Iran coup",
+   "start": 1953,
+   "out": 2000,
+   "years": 47,
+   "via": "Leak or whistleblower",
+   "verdict": "documented"
+  },
+  {
+   "name": "Katyn massacre",
+   "start": 1940,
+   "out": 1990,
+   "years": 50,
+   "via": "Admitted",
+   "verdict": "documented"
+  },
+  {
+   "name": "Area 51",
+   "start": 1955,
+   "out": 2013,
+   "years": 58,
+   "via": "Journalists or researchers",
+   "verdict": "partly"
+  }
+ ]
+}

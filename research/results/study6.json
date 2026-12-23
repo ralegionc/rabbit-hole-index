@@ -1,0 +1,5978 @@
+{
+ "broad_incl_reuters_ap": {
+  "n_spikes": 371,
+  "with_factcheck_within_30d": 132,
+  "median_days_to_first_factcheck": 4.5,
+  "within_3_days": 60,
+  "half_life_fast_factcheck": {
+   "n": 59,
+   "median": 2
+  },
+  "half_life_no_factcheck": {
+   "n": 222,
+   "median": 1.0
+  },
+  "mannwhitney": {
+   "U": 7443.5,
+   "p": 0.077
+  },
+  "spikes": [
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20181211",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190716",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 4
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230721",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230822",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20260401",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20261010",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20170129",
+    "first_factcheck_days": 11,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20170320",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 3
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20171122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20191026",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20200211",
+    "first_factcheck_days": 12,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20240908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20260407",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20170809",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20190728",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20191024",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20210111",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20230910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20240827",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20260123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20260918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180411",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180529",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180630",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180801",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180913",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20181201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190224",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190329",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190429",
+    "first_factcheck_days": 23,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190704",
+    "first_factcheck_days": 14,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20191111",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200209",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200313",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 38
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200701",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200812",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20201007",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20210106",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 7
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20210812",
+    "first_factcheck_days": 3,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20211103",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20220913",
+    "first_factcheck_days": 3,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20221207",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20230322",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20230707",
+    "first_factcheck_days": 26,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 9
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20240714",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20250718",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20260201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20170325",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20171231",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20190707",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20190810",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200114",
+    "first_factcheck_days": 26,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 4
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200317",
+    "first_factcheck_days": 22,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200601",
+    "first_factcheck_days": 11,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20210107",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 10
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20221230",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20231128",
+    "first_factcheck_days": 3,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20240804",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20240923",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250306",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250718",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20260131",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 7
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20170328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20171021",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 3
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20181122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20191122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20201124",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20211123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20220124",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20221122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230120",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230505",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230725",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20231106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 24
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250318",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20170713",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20170910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20180910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20190910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20191229",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20200910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20210906",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 7
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20220911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20230910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20240627",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20260907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 7
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20201230",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20210812",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20220908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20221018",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20230706",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20241013",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20261009",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170506",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170719",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170920",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20180115",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20190808",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20191004",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20210524",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20210908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20220625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20220907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230321",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230610",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20261015",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20240805",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20241108",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20260115",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Great Replacement",
+    "verdict": "noevidence",
+    "spike_start": "20241206",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "Great Replacement",
+    "verdict": "noevidence",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20170402",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20170608",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20171002",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20171212",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180214",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180417",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180524",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180801",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20181214",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190214",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190325",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190605",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190804",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20191214",
+    "first_factcheck_days": 17,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20200128",
+    "first_factcheck_days": 10,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20200526",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20201028",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20201214",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20210323",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20210903",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20211115",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220324",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220524",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220726",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 21
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220923",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20221202",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230217",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230328",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20231020",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20231209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240313",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240602",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240823",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240925",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20241114",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20250828",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20251014",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20251215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20260421",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230425",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230703",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230808",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20231030",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20231201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240104",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240311",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20241107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20241224",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20250707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20250914",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20260623",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20260804",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220405",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20221016",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20230110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20240525",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20241210",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20260129",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20220605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 55
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20230610",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20231029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20241210",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20250317",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20260514",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20170605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20171213",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20180115",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20181116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190217",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190401",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190901",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20191006",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20191114",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200120",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200329",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200529",
+    "first_factcheck_days": 14,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210116",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210309",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210426",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20211123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20220117",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20220810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20230116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20231119",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20240116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20241117",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20250130",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20250817",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20260119",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20261004",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20200904",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 15
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20201202",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 22
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20210404",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20210803",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 11
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20230425",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20231106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20231208",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20240716",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20260528",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20211215",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20221029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20230226",
+    "first_factcheck_days": 3,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 3
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20230615",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20240328",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20240603",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20241203",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250126",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250312",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250418",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20251102",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260429",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260623",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260728",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20191024",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 47
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200106",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200527",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 11
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200702",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20201010",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210510",
+    "first_factcheck_days": 12,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210624",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210810",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20211129",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20211230",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20220219",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20220628",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20221127",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20230501",
+    "first_factcheck_days": 14,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20230810",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20231220",
+    "first_factcheck_days": 16,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 5
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20240407",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20240918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250227",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250426",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250707",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250911",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20251031",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20251219",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20260131",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 9
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20260810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20190131",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20190830",
+    "first_factcheck_days": 20,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20191220",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20200715",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20201020",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20201205",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210202",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210423",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210713",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210818",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210921",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20211125",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220113",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220221",
+    "first_factcheck_days": 10,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220506",
+    "first_factcheck_days": 11,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220623",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220805",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220923",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230125",
+    "first_factcheck_days": 23,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230301",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230719",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20231209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 9
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240205",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240318",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240919",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20241103",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20241206",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250110",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250316",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250921",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260527",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260723",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20230629",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20230729",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20231121",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20240113",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20241113",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20241216",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20251121",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260508",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260609",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260814",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260930",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20210513",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": null
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20210708",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20220708",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230213",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230430",
+    "first_factcheck_days": 30,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230609",
+    "first_factcheck_days": 26,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230726",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 3
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230913",
+    "first_factcheck_days": 22,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20240708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20250226",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20250708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20260612",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Vaccines cause autism",
+    "verdict": "noevidence",
+    "spike_start": "20241115",
+    "first_factcheck_days": 8,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20210831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20220605",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20220821",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20221110",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20230506",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20230901",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20231116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20240831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20250831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20260831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20170310",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20170818",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20171213",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20181109",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20190603",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20191219",
+    "first_factcheck_days": 27,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20200204",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20200814",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20201107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20210107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20210427",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20211215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240722",
+    "first_factcheck_days": 30,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240821",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20241105",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20250126",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20260320",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20230815",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20241105",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20241029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20250104",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20260412",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20180102",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20180625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20190711",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20190919",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20210428",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20210625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20230727",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20250730",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20260625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   }
+  ]
+ },
+ "strict_factcheck_sites": {
+  "n_spikes": 371,
+  "with_factcheck_within_30d": 72,
+  "median_days_to_first_factcheck": 6.0,
+  "within_3_days": 23,
+  "half_life_fast_factcheck": {
+   "n": 23,
+   "median": 2
+  },
+  "half_life_no_factcheck": {
+   "n": 283,
+   "median": 1
+  },
+  "mannwhitney": {
+   "U": 3959.5,
+   "p": 0.059
+  },
+  "spikes": [
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20181211",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190716",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 4
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230721",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230822",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20260401",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Moon landing hoax",
+    "verdict": "noevidence",
+    "spike_start": "20261010",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20170129",
+    "first_factcheck_days": 11,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20170320",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20171122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20191026",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20200211",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20240908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Flat Earth",
+    "verdict": "noevidence",
+    "spike_start": "20260407",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20170809",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20190728",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20191024",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20210111",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20230910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20240827",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20260123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Chemtrails",
+    "verdict": "noevidence",
+    "spike_start": "20260918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180411",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180529",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180630",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180801",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20180913",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20181201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190224",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190329",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190429",
+    "first_factcheck_days": 23,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20190704",
+    "first_factcheck_days": 14,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20191111",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200209",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200313",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 38
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200701",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20200812",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20201007",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20210106",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 7
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20210812",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20211103",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20220913",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20221207",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20230322",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20230707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 9
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20240714",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20250718",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "QAnon",
+    "verdict": "noevidence",
+    "spike_start": "20260201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20170325",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20171231",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20190707",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20190810",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200114",
+    "first_factcheck_days": 26,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 4
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200317",
+    "first_factcheck_days": 22,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20200601",
+    "first_factcheck_days": 11,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20210107",
+    "first_factcheck_days": 25,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 10
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20221230",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20231128",
+    "first_factcheck_days": 3,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20240804",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20240923",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250306",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20250718",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Pizzagate",
+    "verdict": "noevidence",
+    "spike_start": "20260131",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 7
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20170328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20171021",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 3
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20181122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20191122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20201124",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20211123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20220124",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20221122",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230120",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230505",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20230725",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20231106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 24
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250318",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "JFK assassination",
+    "verdict": "unresolved",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20170713",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20170910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20180910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20190910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20191229",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20200910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20210906",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 7
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20220911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20230910",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20240627",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "9/11 inside job",
+    "verdict": "noevidence",
+    "spike_start": "20260907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 7
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20201230",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20210812",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20220908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20221018",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20230706",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20241013",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Reptilians",
+    "verdict": "noevidence",
+    "spike_start": "20261009",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170506",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170719",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20170920",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20180115",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20190808",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20191004",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20210524",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20210908",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20220625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20220907",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230321",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230610",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20230831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Paul is dead",
+    "verdict": "noevidence",
+    "spike_start": "20261015",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20240805",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20241108",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "New World Order",
+    "verdict": "noevidence",
+    "spike_start": "20260115",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Great Replacement",
+    "verdict": "noevidence",
+    "spike_start": "20241206",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": null
+   },
+   {
+    "case": "Great Replacement",
+    "verdict": "noevidence",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20170402",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20170608",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20171002",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20171212",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180214",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180417",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180524",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20180801",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20181214",
+    "first_factcheck_days": 29,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190214",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190325",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190605",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190804",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20190918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20191214",
+    "first_factcheck_days": 19,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20200128",
+    "first_factcheck_days": 10,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20200526",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20201028",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20201214",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20210323",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20210903",
+    "first_factcheck_days": 8,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20211115",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220324",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220524",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220726",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 21
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20220923",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20221202",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230217",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20230328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20231020",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20231209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240313",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240602",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240823",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20240925",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20241114",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20250828",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20251014",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20251215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Sandy Hook hoax",
+    "verdict": "noevidence",
+    "spike_start": "20260421",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230425",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230703",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20230808",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20231030",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20231201",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240104",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240311",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20241107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20241224",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20250707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20250914",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20260623",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Dead Internet",
+    "verdict": "partly",
+    "spike_start": "20260804",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20220405",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20221016",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20230110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20240525",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20241210",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Birds Aren't Real",
+    "verdict": "satire",
+    "spike_start": "20260129",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20220605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 55
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20230610",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20231029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20240714",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20241210",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20250317",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "MKUltra",
+    "verdict": "documented",
+    "spike_start": "20260514",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20170605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20171213",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20180115",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20181116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190217",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190401",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20190901",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20191006",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20191114",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200120",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200329",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20200529",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210309",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20210426",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20211123",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20220117",
+    "first_factcheck_days": 9,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20220810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20230116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20231119",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20240116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20241117",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20250130",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20250817",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20260119",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COINTELPRO",
+    "verdict": "documented",
+    "spike_start": "20261004",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20200904",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 15
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20201202",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 22
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20210404",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20210803",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 11
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20230425",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20231106",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20231208",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20240716",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Tuskegee study",
+    "verdict": "documented",
+    "spike_start": "20260528",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20211215",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20221029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20230226",
+    "first_factcheck_days": 4,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20230615",
+    "first_factcheck_days": 15,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20240328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20240603",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20241203",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250126",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250312",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20250418",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20251102",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260429",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260623",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "COVID lab leak",
+    "verdict": "unresolved",
+    "spike_start": "20260728",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20191024",
+    "first_factcheck_days": 12,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 47
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200106",
+    "first_factcheck_days": 8,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200527",
+    "first_factcheck_days": 13,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 11
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20200702",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20201010",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210510",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210624",
+    "first_factcheck_days": 1,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20210810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20211129",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20211230",
+    "first_factcheck_days": 5,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20220219",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20220628",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20221127",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20230501",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 6
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20230810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20231220",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20240407",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20240918",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250227",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250426",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250707",
+    "first_factcheck_days": 2,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20250911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20251031",
+    "first_factcheck_days": 18,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20251219",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20260131",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 9
+   },
+   {
+    "case": "Epstein’s death",
+    "verdict": "unresolved",
+    "spike_start": "20260810",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20190131",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20190830",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20191220",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20200715",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20201020",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20201205",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210202",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210423",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210713",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210818",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20210921",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20211125",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220113",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220221",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220506",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220623",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220805",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20220923",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230125",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230301",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20230719",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20231209",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 9
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240205",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240318",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240707",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20240919",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20241103",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20241206",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250316",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20250921",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260527",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Havana syndrome",
+    "verdict": "unresolved",
+    "spike_start": "20260723",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20230629",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20230729",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20231121",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20240113",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20241113",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20241216",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20251121",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260508",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260609",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260814",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "UFO crash retrieval",
+    "verdict": "noevidence",
+    "spike_start": "20260930",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20210513",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": null
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20210708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20220708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230213",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230430",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230609",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230726",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20230913",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20240708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20250226",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20250708",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Roswell",
+    "verdict": "partly",
+    "spike_start": "20260612",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 3
+   },
+   {
+    "case": "Vaccines cause autism",
+    "verdict": "noevidence",
+    "spike_start": "20241115",
+    "first_factcheck_days": 8,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20210831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20220605",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20220821",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20221110",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20230506",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20230901",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20231116",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20240831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20250831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Princess Diana",
+    "verdict": "noevidence",
+    "spike_start": "20260831",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20170310",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20170818",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20171213",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20181109",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20190603",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20191219",
+    "first_factcheck_days": 27,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20200204",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20200814",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20201107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 4
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20210107",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20210427",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20211215",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240328",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240722",
+    "first_factcheck_days": 30,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20240821",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20241105",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20250126",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Obama birthplace",
+    "verdict": "noevidence",
+    "spike_start": "20260320",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20230815",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20240911",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "2020 election stolen",
+    "verdict": "noevidence",
+    "spike_start": "20241105",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20241029",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 2
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20250104",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Springfield pets",
+    "verdict": "noevidence",
+    "spike_start": "20260412",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20180102",
+    "first_factcheck_days": 6,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20180625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20190711",
+    "first_factcheck_days": 7,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20190919",
+    "first_factcheck_days": 0,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20210428",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": true,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20210625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20230727",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 2
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20250730",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 5
+   },
+   {
+    "case": "Area 51",
+    "verdict": "partly",
+    "spike_start": "20260625",
+    "first_factcheck_days": null,
+    "factcheck_in_prior_30d": false,
+    "half_life_days": 1
+   }
+  ]
+ }
+}

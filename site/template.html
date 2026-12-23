@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Rabbit Hole Index</title>
+<meta name="description" content="An interactive case-file archive of 120 conspiracy theories, from real secret programs to invented plots, with evidence and sources for each. Includes a guess-if-it-really-happened quiz game, a cover-up leak calculator, a timeline, a family tree of theories, polls, a belief test and charts from original data studies.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=Special+Elite&display=swap">
+<style>
+/* Layout: a drawer of government case files. One open file (exhibit) up top, the drawer of cards below, then three reports: secrets, belief, psychology. */
+:root {
+  --paper: #e9edf1; --sheet: #fbfcfd; --ink: #19202c; --muted: #586274; --rule: #cdd4dd;
+  --stamp: #5b3fa8; --redact: #19202c; --chart-fill: rgba(91,63,168,.12);
+  --documented: #1d7650; --partly: #2c6391; --unresolved: #94620a; --noevidence: #b3342b; --satire: #6b6380; --fabricated: #a3367c;
+  --f1: #b3342b; --f2: #5b3fa8; --f3: #1d7650; --f4: #94620a; --f5: #2c6391;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --f-data: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --f-stamp: "Special Elite", "Courier New", Courier, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #10141b; --sheet: #181e27; --ink: #e2e6ed; --muted: #98a2b2; --rule: #2a323e;
+  --stamp: #ab96ee; --redact: #e2e6ed; --chart-fill: rgba(171,150,238,.16);
+  --documented: #5fcb98; --partly: #7fb5e3; --unresolved: #e2ad55; --noevidence: #f0837a; --satire: #b4abc9; --fabricated: #ec8fcb;
+  --f1: #f0837a; --f2: #ab96ee; --f3: #5fcb98; --f4: #e2ad55; --f5: #7fb5e3;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #10141b; --sheet: #181e27; --ink: #e2e6ed; --muted: #98a2b2; --rule: #2a323e;
+  --stamp: #ab96ee; --redact: #e2e6ed; --chart-fill: rgba(171,150,238,.16);
+  --documented: #5fcb98; --partly: #7fb5e3; --unresolved: #e2ad55; --noevidence: #f0837a; --satire: #b4abc9; --fabricated: #ec8fcb;
+  --f1: #f0837a; --f2: #ab96ee; --f3: #5fcb98; --f4: #e2ad55; --f5: #7fb5e3;
+  color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+p { margin: 0; }
+a { color: var(--stamp); }
+.eyebrow, .label { font-family: var(--f-data); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.num { font-family: var(--f-data); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+
+header { display: grid; gap: 14px; max-width: 780px; }
+h1 { font-size: clamp(40px, 7vw, 72px); font-weight: 700; line-height: .95; }
+.dek { font-size: 19px; max-width: 64ch; }
+.redline { display: flex; gap: 8px; flex-wrap: wrap; }
+.bar-r { display: inline-block; height: 15px; background: var(--redact); border-radius: 1px; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--f-display); font-weight: 600; font-size: 15px; }
+nav.toc a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--rule); padding-bottom: 2px; }
+nav.toc a:hover { border-color: var(--stamp); }
+
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.finding { background: var(--sheet); padding: 18px 20px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.finding .big { font-family: var(--f-display); font-size: 28px; font-weight: 700; line-height: 1.05; }
+.finding p { color: var(--muted); font-size: 15px; }
+
+section.report { display: grid; gap: 18px; }
+.report > h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 700; }
+.report > .lede { font-size: 17px; max-width: 70ch; }
+.panel { background: var(--sheet); border: 1px solid var(--rule); padding: 22px; min-width: 0; display: grid; gap: 14px; align-content: start; }
+.panel h3 { font-size: 21px; font-weight: 700; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+
+/* Exhibit */
+.exhibit { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; }
+@media (max-width: 860px) { .exhibit { grid-template-columns: 1fr; } }
+.ex-head { display: grid; gap: 6px; }
+.ex-head h2 { font-size: 32px; font-weight: 700; line-height: 1.05; }
+.ex-meta { display: flex; gap: 6px 20px; flex-wrap: wrap; font-size: 14px; color: var(--muted); align-items: center; }
+.ex-meta b { color: var(--ink); font-weight: 500; }
+#chart { width: 100%; height: 300px; position: relative; }
+#chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.axis text { fill: var(--muted); font-family: var(--f-data); font-size: 12px; }
+.grid line { stroke: var(--rule); stroke-width: 1; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--sheet); font-family: var(--f-data); font-size: 12px; padding: 6px 8px; border-radius: 3px; white-space: nowrap; transform: translate(-50%, -125%); }
+.evidence { display: grid; gap: 14px; align-content: start; }
+.evidence .claim { font-size: 19px; font-weight: 500; line-height: 1.4; }
+.ev { display: grid; gap: 4px; padding-left: 12px; border-left: 3px solid var(--rule); }
+.ev.for { border-color: var(--unresolved); } .ev.against { border-color: var(--partly); } .ev.check { border-color: var(--documented); } .ev.exposed { border-color: var(--stamp); }
+.ev .label { font-size: 11px; }
+.pollbox { display: flex; gap: 14px; align-items: baseline; background: var(--paper); padding: 12px 14px; }
+.pollbox .big { font-family: var(--f-display); font-size: 30px; font-weight: 700; color: var(--stamp); white-space: nowrap; }
+.pollbox p { font-size: 14px; }
+
+/* Controls + cards */
+.controls { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
+.group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.group .label { margin-right: 4px; }
+button.chip { font: 500 14px var(--f-display); color: var(--ink); background: transparent; border: 1px solid var(--rule); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+button.chip:hover { border-color: var(--muted); }
+button.chip[aria-pressed="true"] { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
+button:focus-visible, .card:focus-visible, .rowbtn:focus-visible { outline: 2px solid var(--stamp); outline-offset: 2px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 14px; }
+.card { background: var(--sheet); border: 1px solid var(--rule); padding: 16px 16px 14px; display: grid; gap: 10px; align-content: start; cursor: pointer; min-width: 0; }
+.card:hover { border-color: var(--muted); }
+.card.active { border-color: var(--stamp); box-shadow: inset 0 0 0 1px var(--stamp); }
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.card h3 { font-size: 20px; font-weight: 700; line-height: 1.1; }
+.opened { font-family: var(--f-data); font-size: 11px; color: var(--muted); margin-top: 3px; }
+.stamp { font-family: var(--f-stamp); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid currentColor; padding: 2px 6px 1px; border-radius: 3px; transform: rotate(-4deg); white-space: nowrap; flex: none; margin-top: 2px; }
+.flat { transform: none; }
+.v-documented { color: var(--documented); } .v-partly { color: var(--partly); } .v-unresolved { color: var(--unresolved); } .v-noevidence { color: var(--noevidence); } .v-satire { color: var(--satire); }
+.card .claim { font-size: 15px; line-height: 1.4; }
+.spark { height: 40px; }
+.spark svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.stats { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 8px; flex-wrap: wrap; }
+.stats b { color: var(--ink); font-weight: 500; }
+
+/* Row charts (secrets, polls, items) */
+.rows { display: grid; gap: 2px; }
+.row { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 64px; gap: 12px; align-items: center; padding: 5px 0; }
+.rowbtn { all: unset; cursor: pointer; font-family: var(--f-display); font-weight: 600; font-size: 15px; line-height: 1.2; }
+.rowbtn:hover { color: var(--stamp); }
+.track { position: relative; height: 16px; }
+.track .fill { position: absolute; top: 0; bottom: 0; border-radius: 2px; }
+.track .tick { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--rule); }
+.row .val { font-family: var(--f-data); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+.row .sub { grid-column: 2 / 4; font-size: 12px; color: var(--muted); font-family: var(--f-data); margin-top: -2px; }
+.axisrow { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 64px; gap: 12px; }
+.axisrow .scale { position: relative; height: 16px; font-family: var(--f-data); font-size: 11px; color: var(--muted); }
+.axisrow .scale span { position: absolute; transform: translateX(-50%); }
+@media (max-width: 600px) {
+  .row, .axisrow { grid-template-columns: minmax(0, 1fr) 56px; }
+  .row .rowbtn, .row .itemtext { grid-column: 1 / 3; }
+  .row .sub { grid-column: 1 / 3; }
+  .axisrow > :first-child { display: none; }
+}
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.statline { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.stat { display: grid; gap: 2px; }
+.stat .big { font-family: var(--f-display); font-size: 30px; font-weight: 700; line-height: 1; }
+.stat span:last-child { font-size: 13px; color: var(--muted); max-width: 26ch; }
+.itemtext { font-size: 14px; line-height: 1.35; }
+.itemtext b { font-family: var(--f-data); font-weight: 500; font-size: 11px; color: var(--muted); margin-right: 6px; }
+.hl { background: var(--chart-fill); box-shadow: 0 0 0 6px var(--chart-fill); border-radius: 2px; }
+
+/* Histogram + heatmap + dot plots */
+#hist svg, #dots svg, #traits svg { display: block; width: 100%; height: auto; overflow: visible; }
+.heat { border-collapse: collapse; font-family: var(--f-data); font-size: 12px; width: 100%; }
+.heat th { font-family: var(--f-display); font-weight: 600; font-size: 13px; text-align: left; padding: 6px 8px; color: var(--ink); }
+.heat thead th { writing-mode: initial; text-align: center; font-size: 12px; }
+.heat td { text-align: center; padding: 10px 6px; color: var(--ink); }
+.scroll-x { overflow-x: auto; }
+.note { font-size: 13px; color: var(--muted); }
+
+.srcs ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 2px; font-size: 14px; }
+.spikenote { font-size: 14px; background: var(--paper); padding: 10px 12px; border-left: 3px solid var(--stamp); }
+.quiz ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.qitem { display: grid; gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.qitem fieldset { border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.qitem legend { padding: 0; margin-bottom: 8px; font-size: 16px; line-height: 1.4; }
+.qitem label { display: grid; justify-items: center; gap: 4px; font-size: 12px; color: var(--muted); text-align: center; cursor: pointer; padding: 6px 2px; border: 1px solid var(--rule); border-radius: 4px; line-height: 1.2; }
+.qitem input { accent-color: var(--stamp); margin: 0; }
+.qitem label:has(input:checked) { border-color: var(--stamp); color: var(--ink); background: var(--chart-fill); }
+.qitem .after { font-size: 13px; color: var(--muted); min-height: 1.2em; }
+#quiz-result { display: grid; gap: 14px; }
+#quiz-result .rows { max-width: 720px; }
+#quiz-hist { max-width: 560px; }
+#quiz-hist svg { display: block; width: 100%; height: auto; overflow: visible; }
+.heat.world td { padding: 7px 6px; }
+.heat.world td.hot { outline: 2px solid var(--stamp); outline-offset: -2px; font-weight: 500; }
+.heat.world th.rowh { font-family: var(--f-display); font-weight: 600; font-size: 13px; white-space: nowrap; }
+footer { border-top: 1px solid var(--rule); padding-top: 18px; display: grid; gap: 10px; font-size: 14px; color: var(--muted); max-width: 84ch; }
+@media (max-width: 520px) { #chart { height: 230px; } .panel { padding: 16px 14px; } .dek { font-size: 17px; } }
+@media (prefers-reduced-motion: no-preference) { .card, .rowbtn { transition: border-color .15s, color .15s; } }
+/* ===== Added in v4: game, calculator, timeline, family tree, research, tests ===== */
+.btn { font: 600 17px var(--f-display); min-height: 48px; padding: 10px 18px; border: 2px solid var(--ink); background: var(--sheet); color: var(--ink); border-radius: 4px; cursor: pointer; }
+.btn:hover { background: var(--ink); color: var(--sheet); }
+.btn.solid { background: var(--stamp); border-color: var(--stamp); color: var(--sheet); }
+.btn.solid:hover { background: var(--ink); border-color: var(--ink); }
+.linkish { all: unset; cursor: pointer; color: var(--stamp); text-decoration: underline; font-weight: 500; }
+.linkish:focus-visible, .btn:focus-visible, .sq:focus-visible, .node:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--stamp); outline-offset: 2px; }
+.game { background: var(--sheet); border: 1px solid var(--rule); padding: clamp(18px, 4vw, 40px); display: grid; gap: 18px; min-height: 360px; align-content: space-between; }
+.game .q { font-family: var(--f-stamp); font-size: clamp(22px, 3.6vw, 36px); line-height: 1.25; max-width: 30ch; text-wrap: pretty; }
+.game .acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.game .pips { display: flex; gap: 5px; }
+.game .pips i { width: 20px; height: 8px; background: var(--rule); border-radius: 1px; }
+.game .pips i.ok { background: var(--documented); } .game .pips i.no { background: var(--noevidence); } .game .pips i.now { background: var(--ink); }
+.game .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 15px; color: var(--muted); }
+.game .reveal { display: grid; gap: 8px; max-width: 66ch; }
+.game .reveal b.v { font-family: var(--f-display); font-size: 24px; }
+.finder { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 10px; }
+.finder input, .finder select { font: 16px var(--f-body); min-height: 44px; width: 100%; min-width: 0; padding: 8px 12px; border: 1px solid var(--muted); border-radius: 4px; background: var(--sheet); color: var(--ink); }
+.finder .btn { font-size: 15px; min-height: 44px; padding: 6px 14px; }
+@media (max-width: 700px) { .finder { grid-template-columns: 1fr 1fr; } .finder input { grid-column: 1 / 3; } .finder .btn { grid-column: 1 / 3; } }
+.empty { padding: 24px; border: 1px dashed var(--muted); }
+.more { justify-self: center; }
+.v-fabricated { color: var(--fabricated); }
+.tl { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(20px, 1fr); gap: 3px; align-items: end; min-width: 600px; }
+.tl .col { display: flex; flex-direction: column-reverse; gap: 3px; align-items: stretch; }
+.tl .lab { font-family: var(--f-data); font-size: 12px; color: var(--muted); text-align: center; order: -1; padding-top: 5px; white-space: nowrap; }
+.sq { all: unset; box-sizing: border-box; cursor: pointer; height: 20px; border-radius: 2px; background: var(--c); }
+.sq:hover { box-shadow: 0 0 0 2px var(--ink); }
+.tlname { font-family: var(--f-display); font-weight: 600; font-size: 18px; min-height: 1.5em; }
+.calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; }
+@media (max-width: 860px) { .calc { grid-template-columns: minmax(0, 1fr); } }
+.calc > *, .calc label > * { min-width: 0; } .calc select { width: 100%; }
+.calc label { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; gap: 6px; font-family: var(--f-display); font-weight: 600; font-size: 17px; }
+.calc label output { font-size: 28px; font-weight: 700; color: var(--stamp); }
+.calc input[type=range] { width: 100%; height: 32px; accent-color: var(--stamp); margin: 0; }
+.calc .out { font-family: var(--f-display); font-weight: 700; font-size: clamp(48px, 9vw, 84px); line-height: .95; }
+#leak { width: 100%; height: 220px; display: block; overflow: visible; }
+.tree { display: grid; gap: 26px; }
+.line-h { display: grid; gap: 10px; }
+.chain { display: flex; flex-wrap: wrap; gap: 8px 0; align-items: center; }
+.node { all: unset; box-sizing: border-box; cursor: pointer; background: var(--paper); border-bottom: 4px solid var(--c); padding: 8px 12px; font-family: var(--f-display); font-weight: 600; font-size: 16px; line-height: 1.2; min-height: 44px; }
+.node small { display: block; font: 400 13px var(--f-data); color: var(--muted); }
+.node:hover { background: var(--chart-fill); }
+.chain .arr { padding: 0 8px; color: var(--muted); font-size: 20px; }
+.line-h p { max-width: 74ch; }
+.studies { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; }
+.studies .panel h3 { line-height: 1.15; }
+.studies svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sbar { display: grid; grid-template-columns: 8.5em minmax(0, 1fr) 3.4em; gap: 8px; align-items: center; font-size: 14px; }
+.sbar i { display: block; height: 18px; border-radius: 2px; background: var(--stamp); min-width: 2px; }
+.sbar span:last-child { font-family: var(--f-data); font-size: 13px; text-align: right; }
+.tests { display: grid; gap: 0; }
+.tests > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 6px 28px; padding: 18px 0; border-top: 1px solid var(--rule); }
+.tests > div:first-child { border-top: 0; padding-top: 0; }
+@media (max-width: 700px) { .tests > div { grid-template-columns: minmax(0, 1fr); } }
+nav.toc { gap: 0 18px; } nav.toc a { padding-block: 8px; }
+@media (max-width: 700px) { nav.toc { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } nav.toc::-webkit-scrollbar { display: none; } nav.toc a { flex: none; } }
+header { max-width: none; min-width: 0; } header .dek { max-width: 72ch; }
+.wrap > * { min-width: 0; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1>Rabbit Hole Index</h1>
+    <p class="dek" id="dek"></p>
+    <div class="redline" aria-hidden="true"><span class="bar-r" style="width:9ch"></span><span class="bar-r" style="width:4ch"></span><span class="bar-r" style="width:14ch"></span><span class="bar-r" style="width:6ch"></span></div>
+    <nav class="toc" aria-label="Sections"><a href="#play">Real or invented?</a><a href="#cases">The files</a><a href="#timeline">Timeline</a><a href="#secrets">Can secrets stay secret?</a><a href="#calculator">Cover-up calculator</a><a href="#family">Family tree</a><a href="#tests">Five tests</a><a href="#belief">How many believe</a><a href="#psychology">Why people believe</a><a href="#test">Take the test</a><a href="#studies">Our studies</a><a href="#world">Around the world</a><a href="#method">Sources</a></nav>
+  </header>
+
+  <section class="report" id="play">
+    <h2>Real or invented?</h2>
+    <p class="lede">Ten claims, each one either proven or not. Some of the strangest really happened.</p>
+    <div class="game" id="game"></div>
+  </section>
+
+  <section class="findings" id="findings" aria-label="Key findings"></section>
+
+  <section class="report" id="cases">
+    <h2>The files</h2>
+    <p class="lede">Pick any file to open it. Each one shows how often people looked it up on English Wikipedia, what believers point to, what the evidence shows, and where possible something you can check without trusting any government.</p>
+    <div class="panel exhibit" aria-live="polite">
+      <div style="display:grid;gap:12px;min-width:0">
+        <div class="ex-head"><div class="eyebrow">Open file · monthly Wikipedia page views</div><h2 id="ex-name"></h2><div class="ex-meta" id="ex-meta"></div></div>
+        <div id="chart"></div>
+        <div class="spikenote" id="ex-spike" hidden></div>
+        <p class="note" id="ex-note"></p>
+      </div>
+      <div class="evidence" id="evidence"></div>
+    </div>
+    <div class="finder"><input id="f-q" type="search" placeholder="Search names, claims and evidence" aria-label="Search the files"><select id="f-topic" aria-label="Topic"></select><select id="f-region" aria-label="Place"></select><button class="btn" id="f-rand" type="button">Open a random file</button></div>
+    <div class="controls">
+      <div class="group" id="filters"><span class="label">Show</span></div>
+      <div class="group" id="sorts"><span class="label">Sort</span></div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <button class="btn more" id="cards-more" type="button" hidden></button>
+  </section>
+
+  <section class="report" id="timeline">
+    <h2>Every age has its plots</h2>
+    <p class="lede">Each square is one file, placed by when the plot or the rumour began. Point at a square to see its name, or select it to open the file. Two in three from the 1930s to the 1970s turned out at least partly true, against about one in six since 1990. That doesn’t show that governments reformed. Older archives have had time to open, failed old rumours are easier to forget, and we chose which files to include.</p>
+    <div class="panel">
+      <div class="legend" id="tl-legend"></div>
+      <div class="tlname" id="tl-name" aria-live="polite">Gunpowder Plot, 1605</div>
+      <div class="scroll-x"><div class="tl" id="tl"></div></div>
+    </div>
+  </section>
+
+  <section class="report" id="secrets">
+    <h2>Can secrets stay secret?</h2>
+    <p class="lede" id="secrets-lede"></p>
+    <div class="panel">
+      <div class="statline" id="secret-stats"></div>
+      <div class="legend"><span><i style="background:var(--documented)"></i>Turned out true</span><span><i style="background:var(--partly)"></i>Partly true</span><span>Bar runs from when the secret began to when it came out</span></div>
+      <div class="axisrow"><span></span><div class="scale" id="secret-scale"></div><span></span></div>
+      <div class="rows" id="secret-rows"></div>
+    </div>
+  </section>
+
+  <section class="report" id="calculator">
+    <h2>How big can a cover-up get?</h2>
+    <p class="lede">In 2016 physicist David Robert Grimes worked out, from three real scandals, how likely each person in a secret is to give it away each year. Set the size and age of a plot to see what his model predicts.</p>
+    <div class="panel">
+      <div class="controls" id="calc-pre"></div>
+      <div class="calc">
+        <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start">
+          <label for="calc-n">People who know <output id="calc-no" for="calc-n"></output><input type="range" id="calc-n" min="0" max="6" step="0.02" value="5.614"></label>
+          <label for="calc-y">Years since it began <output id="calc-yo" for="calc-y"></output><input type="range" id="calc-y" min="1" max="100" value="57"></label>
+          <label for="calc-p">How careful they are <select id="calc-p" style="font:16px var(--f-body);min-height:44px;padding:8px;background:var(--sheet);color:var(--ink);border:1px solid var(--muted);border-radius:4px"><option value="low">Very careful (the paper’s main figure, 4 in a million a year)</option><option value="high">Less careful (its higher figure, 245 in a million)</option></select></label>
+        </div>
+        <div style="display:grid;gap:10px;align-content:start">
+          <div class="out" id="calc-out"></div><p id="calc-say"></p>
+          <svg id="leak" role="img" aria-label="Chance of a leak by years since the secret began"></svg>
+        </div>
+      </div>
+      <p id="calc-note" style="max-width:74ch"></p>
+      <p class="note">Treat this as a rough guide. The leak rate rests on only three exposed secrets (NSA surveillance, Tuskegee and an FBI forensics scandal), and it assumes everyone involved knows the full truth. A leak can also be ignored: people reported the Post Office scandal for years before anyone listened. Source: <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0147905">Grimes, PLOS ONE, 2016</a>, with its <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151003">correction</a>.</p>
+    </div>
+  </section>
+
+  <section class="report" id="family">
+    <h2>Old stories in new clothes</h2>
+    <p class="lede">Few theories are new. Follow the same story from one century’s villains to the next, or from a real secret to the myths it left behind. An arrow means a later version of a similar story, and the text says where one directly fed the other. Select any name to open its file.</p>
+    <div class="panel tree" id="tree"></div>
+  </section>
+
+  <section class="report" id="tests">
+    <h2>Five tests for any theory</h2>
+    <p class="lede">These come from comparing the plots in this archive that were proven with the ones that never were. None of them settles a question alone.</p>
+    <div class="panel tests">
+      <div><h3>Is the goal small and specific?</h3><p>Real plots tend to want one thing: <button class="linkish" data-open="Phoebus cartel">shorter-lived bulbs</button>, <button class="linkish" data-open="Mukden incident">a pretext for one invasion</button>, or a hidden mistake. Theories about running the whole world, such as the <button class="linkish" data-open="New World Order conspiracy theory">New World Order</button>, have never been proven.</p></div>
+      <div><h3>Has it left paper, people or wreckage?</h3><p>The proven cases ended in something you can hold: <button class="linkish" data-open="Tobacco industry playbook">company memos</button>, <button class="linkish" data-open="Dreyfus affair">a forger’s confession</button>, or <button class="linkish" data-open="MKUltra">misfiled boxes</button>. After decades of searching, <button class="linkish" data-open="Polybius (urban legend)">Polybius</button> has left nothing.</p></div>
+      <div><h3>Would a rival have exposed it?</h3><p>Moscow tracked the <button class="linkish" data-open="Moon landing conspiracy theories">Moon landings</button> and stayed silent. Be careful with this test, though. The CIA knew about the <button class="linkish" data-open="Kyshtym disaster">Kyshtym disaster</button> and said nothing, because the truth would have hurt its own nuclear industry.</p></div>
+      <div><h3>Did it make a prediction that failed?</h3><p><button class="linkish" data-open="Jade Helm 15 conspiracy theories">Jade Helm</button> was supposed to bring martial law by September 2015. <button class="linkish" data-open="Nibiru cataclysm">Nibiru</button> was due in 2003, 2012 and 2017. Watch what believers do when the date passes.</p></div>
+      <div><h3>Could anything prove it wrong?</h3><p>If every piece of missing evidence counts as proof of the cover-up, nothing can. The <button class="linkish" data-open="Bielefeld conspiracy">Bielefeld joke</button> was written to show this: anyone who has been there is ‘in on it’.</p></div>
+    </div>
+  </section>
+
+  <section class="report" id="belief">
+    <h2>How many people believe it</h2>
+    <p class="lede">Real polls, each with its pollster, year and exact population. Wording differs between polls, so compare them with care. Theories with no reliable national poll are left out rather than estimated.</p>
+    <div class="panel">
+      <div class="axisrow"><span></span><div class="scale" id="poll-scale"></div><span></span></div>
+      <div class="rows" id="poll-rows"></div>
+    </div>
+  </section>
+
+  <section class="report" id="psychology">
+    <h2>Why people believe</h2>
+    <p class="lede" id="psy-lede"></p>
+    <div class="panel">
+      <h3>Fifteen statements, ranked by how many agreed</h3>
+      <div class="legend" id="facet-legend"></div>
+      <div class="axisrow"><span></span><div class="scale" id="item-scale"></div><span></span></div>
+      <div class="rows" id="item-rows"></div>
+      <p class="note">“Agreed” means answering 4 (probably true) or 5 (definitely true) on the survey’s 1–5 scale.</p>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>Beliefs travel together</h3>
+        <p id="together-text"></p>
+        <div class="scroll-x"><table class="heat" id="heat"></table></div>
+        <p class="note">Correlation between people’s average scores on each theme. 0 means no relationship and 1 means they move in perfect step.</p>
+      </div>
+      <div class="panel">
+        <h3>How many statements each person agreed with</h3>
+        <p id="hist-text"></p>
+        <div id="hist"></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>Who scores higher</h3>
+        <p>Average belief score (1 = definitely not true, 5 = definitely true), with 95% confidence intervals. Groups with fewer than 30 people are left out. Hover a label for its sample size.</p>
+        <div id="dots"></div>
+      </div>
+      <div class="panel">
+        <h3>Personality barely matters</h3>
+        <p id="traits-text"></p>
+        <div id="traits"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="report" id="test">
+    <h2>Take the test</h2>
+    <p class="lede">Rate the same 15 statements the survey used, then see where you land among the <span id="quiz-n"></span> people who answered them. Your answers stay in this browser and are not sent anywhere.</p>
+    <div class="panel quiz">
+      <ol id="quiz-items"></ol>
+      <div id="quiz-result"></div>
+      <div><button class="chip" id="quiz-reset" type="button">Clear my answers</button></div>
+    </div>
+  </section>
+
+  <section class="report" id="studies">
+    <h2>What our own studies found</h2>
+    <p class="lede">We ran these on public data for this project: daily Wikipedia readership, a global news archive, a survey, and a set of real secrets with checked dates.</p>
+    <div class="studies">
+      <div class="panel"><h3>True stories flash, and rumours linger</h3><div id="st-fade"></div><p>Many true stories get a one-day burst of readers and then drop. Theories without evidence hold on to more of theirs. Leave out the one-day bursts and both fade at about the same speed, so the gap is mostly about how readers arrive, probably through links on busy sites.</p><p class="note">Median share of a spike’s extra readers left on each day after the peak. Spotted in the first 52 files, then confirmed in the 68 added later (p = 0.04 on day one).</p></div>
+      <div class="panel"><h3>Half of old secrets took 18 years or more to come out</h3><div id="st-surv"></div><p>This follows 41 real secrets that began before 1990. A quarter were out within five years, and one in five lasted more than forty.</p><p class="note">Share still hidden, by years since the secret began. Secrets that never came out can’t be counted, so the true picture is slower.</p></div>
+      <div class="panel"><h3>The world looks up on the same day</h3><div id="st-lag"></div><p>When a theory spikes in English, readers in Arabic, French, German, Russian and Spanish peak on the same day 38% of the time, about eight times what chance would give.</p><p class="note">1,282 matched spikes, 2015–2026, by days between the two peaks.</p></div>
+      <div class="panel"><h3>News doesn’t lead the crowd</h3><div id="st-news"></div><p>Around 363 surges of reader interest, news coverage peaked before about as often as after. Usually one event sets off both.</p><p class="note">28 theories, 2017–2026, using the GDELT news archive.</p></div>
+      <div class="panel"><h3>Fact-checks usually miss the moment</h3><div id="st-fact"></div><p>Only one surge in five got a story on a dedicated fact-checking site within a month, and the typical wait was six days. Most of the extra interest is gone after two.</p><p class="note">371 surges. Articles are matched by keyword, so some only mention the theory.</p></div>
+      <div class="panel"><h3>Who believes more</h3><div id="st-who"></div><p>Knowing more words and having a graduate degree went with lower belief, even with age, religion and personality held equal. All of it together explains only 17% of the differences between people.</p><p class="note">Change in belief on a 1–5 scale. Education is compared with high school and religion with agnostics; age and vocabulary are per standard deviation. 1,659 people in an online survey, not a national sample.</p></div>
+    </div>
+  </section>
+
+  <section class="report" id="world">
+    <h2>Around the world</h2>
+    <p class="lede" id="world-lede"></p>
+    <div class="panel">
+      <h3>Share of each language’s reading</h3>
+      <p>These are the 24 theories that stand out most in another language compared with English, among those with an article in all six. Each column shows what share of that language’s page views went to each theory. Outlined cells get at least three times the English share.</p>
+      <div class="scroll-x"><table class="heat world" id="world-heat"></table></div>
+      <p class="note">A language is not a country: Spanish includes Spain and Latin America, and Arabic covers more than 20 countries. Articles in different languages also differ in scope. The Spanish 9/11 article, for example, gets almost no traffic. English counts include former titles. The other languages count only the current title, so an article renamed there can look less popular than it was. Jul 2015 – Oct 2026.</p>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>Who carried out 9/11? Muslims asked in 2011</h3>
+        <p>Share of Muslims in each population who said groups of Arabs carried out the attacks, as the evidence shows.</p>
+        <div class="axisrow"><span></span><div class="scale" id="pew-scale"></div><span></span></div>
+        <div class="rows" id="pew-rows"></div>
+        <p class="note">In Jordan, Egypt, Indonesia and the Palestinian territories, fewer than one in four said so (no exact figure published in the text). Source: <a href="https://www.pewresearch.org/global/2011/07/21/chapter-3-islamic-extremism/">Pew Research Center, 2011</a>. British Muslims split 17% yes, 56% no.</p>
+      </div>
+      <div class="panel">
+        <h3>Urdu Wikipedia</h3>
+        <p id="urdu-text"></p>
+        <div class="rows" id="urdu-rows"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="method">
+    <h2 style="font-size:22px;color:var(--ink)">Sources and limits</h2>
+    <p><b>Page views.</b> <span id="src"></span> Counts are views by people, with traffic Wikimedia identifies as automated left out. When an article was renamed, views under its former titles are added in. Visits through other redirects are not, so totals are lower bounds. The busiest day is for the current title only. Wikimedia’s per-article counts start in July 2015, so earlier spikes, such as the 2013 Snowden leaks, are not on the charts. A page view is curiosity, not belief, and articles on real scandals like Watergate cover far more than the conspiracy angle. Some articles started late. The COVID lab-leak article only began in 2021, and the 2020 election article tracks the post-election lawsuits. Before 2019 the reptilian article covered reptilian humanoids in general.</p>
+    <p><b>Polls.</b> Each figure links to its source. They come from different years, countries and question wordings, and two are for subgroups (marked).</p>
+    <p><b>Survey.</b> <span id="gcbs-src"></span></p>
+    <p><b>Verdicts.</b> “No evidence found” means no evidence has surfaced despite long scrutiny, often including evidence that has nothing to do with any government. It is not a claim that the question is closed forever. “Proven fake” means the plot itself was invented by someone, such as a forger or a false witness. “Unresolved” means serious evidence points more than one way, or key records are still sealed. One label is an exception: 9/11 inside job is marked “Unresolved” by the project owner’s choice, and its file explains why. Our studies count it as “No evidence found”.</p>
+    <p>Data fetched <span id="fetched"></span>.</p>
+  </footer>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const VERDICT = {
+  documented: { label: "Turned out true", stamp: "Documented" },
+  partly:     { label: "Partly true",     stamp: "Partly true" },
+  unresolved: { label: "Unresolved",      stamp: "Unresolved" },
+  noevidence: { label: "No evidence found", stamp: "No evidence" },
+  fabricated: { label: "Proven fake", stamp: "Proven fake" },
+  satire:     { label: "Satire",          stamp: "Satire" },
+};
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmtMonth = k => MONTHS[+k.slice(4,6)-1] + " " + k.slice(0,4);
+const fmtDay = k => +k.slice(6,8) + " " + MONTHS[+k.slice(4,6)-1] + " " + k.slice(0,4);
+const fmtN = n => n >= 1e6 ? (n/1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/,"") + "M" : n >= 1e3 ? Math.round(n/1e3) + "K" : String(Math.round(n));
+const fmtFull = n => n.toLocaleString("en-US");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const words = ["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"];
+const w = n => words[n] || String(n);
+const $ = id => document.getElementById(id);
+
+const months = (() => { const out = []; let y = +DATA.range[0].slice(0,4), m = +DATA.range[0].slice(4,6);
+  const ey = +DATA.range[1].slice(0,4), em = +DATA.range[1].slice(4,6);
+  while (y < ey || (y === ey && m <= em)) { out.push(y + String(m).padStart(2,"0")); if (++m > 12) { m = 1; y++; } } return out; })();
+const cases = DATA.cases.map(c => {
+  const v = DATA.views[c.title];
+  const series = months.map(k => v.monthly[k] || 0);
+  let pi = 0; series.forEach((x,i) => { if (x > series[pi]) pi = i; });
+  const nz = series.filter(x => x > 0).sort((a,b)=>a-b);
+  const median = nz[Math.floor(nz.length/2)] || 1;
+  return { ...c, series, total: series.reduce((a,b)=>a+b,0), peakIdx: pi, peak: series[pi], spikeRatio: series[pi] / median,
+           peakDay: v.peak_day, oldTitles: v.old_titles, sinceN: parseInt(c.since, 10) || 0 };
+});
+const count = v => cases.filter(c => c.verdict === v).length;
+
+$("eyebrow").textContent = "Case files · " + cases.length + " theories · " + fmtMonth(months[0]) + " – " + fmtMonth(months.at(-1));
+$("dek").textContent = `${cases.length} conspiracy theories in one drawer. ${w(count("documented"))[0].toUpperCase()+w(count("documented")).slice(1)} turned out to be true, ${w(count("partly"))} are partly true, ${w(count("unresolved"))} are unresolved, ${w(count("noevidence"))} have no good evidence, ${w(count("fabricated"))} were provably invented, and ${w(count("satire"))} are jokes. Each file shows how often people looked it up, what both sides point to, and how the true ones finally came out.`;
+$("src").textContent = DATA.source + ", " + fmtMonth(months[0]) + " to " + fmtMonth(months.at(-1)) + ".";
+$("fetched").textContent = DATA.fetched;
+
+/* ---------- Findings ---------- */
+const exposedCases = cases.filter(c => c.exposed);
+const hiddenYears = exposedCases.map(c => c.exposed.year - c.exposed.start).sort((a,b)=>a-b);
+const medianHidden = hiddenYears[Math.floor(hiddenYears.length/2)];
+const viaCount = exposedCases.reduce((m,c) => (m[c.exposed.via] = (m[c.exposed.via]||0)+1, m), {});
+const officialAdmit = (viaCount["Admitted"]||0) + (viaCount["Declassified"]||0);
+const G = DATA.gcbs;
+(() => {
+  const byTotal = [...cases].sort((a,b)=>b.total-a.total)[0];
+  const byPeak = [...cases].sort((a,b)=>b.peak-a.peak)[0];
+  const item15 = G.items.find(i => i.q === 15);
+  const items = [
+    [ "Most read", byTotal.name, `${fmtFull(byTotal.total)} views since ${fmtMonth(months[0])}.` ],
+    [ "Biggest single month", byPeak.name, `${fmtFull(byPeak.peak)} views in ${fmtMonth(months[byPeak.peakIdx])}.` ],
+    [ "How the true ones came out", `${exposedCases.length - officialAdmit} of ${exposedCases.length}`, `were exposed by leaks, whistleblowers, journalists or investigators, not offered up by those who kept them.` ],
+    [ "Most-held belief", item15.agree.toFixed(0) + "%", `of ${fmtFull(G.n)} survey respondents agreed that important information is deliberately hidden from the public.` ],
+  ];
+  $("findings").innerHTML = items.map(([l,b,p]) => `<div class="finding"><span class="label">${l}</span><span class="big">${esc(b)}</span><p>${p}</p></div>`).join("");
+})();
+
+/* ---------- Exhibit ---------- */
+let selected = cases.find(c => c.name === "JFK assassination") || cases[0];
+const chartEl = $("chart");
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); const n = v / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p; }
+function drawChart() {
+  const c = selected, Wd = chartEl.clientWidth, Ht = chartEl.clientHeight;
+  const m = { l: 46, r: 12, t: 26, b: 24 }, iw = Wd - m.l - m.r, ih = Ht - m.t - m.b;
+  const ymax = niceMax(Math.max(c.peak, 10)), n = c.series.length;
+  const x = i => m.l + (i / (n - 1)) * iw, y = v => m.t + ih - (v / ymax) * ih;
+  const ticks = [0, .25, .5, .75, 1].map(f => f * ymax);
+  const years = months.map((k,i)=>[k,i]).filter(([k]) => k.endsWith("01"));
+  const step = Wd < 480 ? 3 : Wd < 720 ? 2 : 1;
+  const line = c.series.map((v,i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join("");
+  const area = line + `L${x(n-1).toFixed(1)} ${y(0)}L${x(0)} ${y(0)}Z`;
+  const si = c.spike ? months.indexOf(c.spike.month) : -1;
+  const spikeMark = si >= 0 && si !== c.peakIdx ? `<line x1="${x(si)}" x2="${x(si)}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--stamp)" stroke-dasharray="2 3"/><circle cx="${x(si)}" cy="${y(c.series[si])}" r="4" fill="var(--sheet)" stroke="var(--stamp)" stroke-width="2"/>` : "";
+  const px = x(c.peakIdx), py = y(c.peak), anchor = px > Wd - 140 ? "end" : px < m.l + 110 ? "start" : "middle";
+  chartEl.innerHTML = `<svg viewBox="0 0 ${Wd} ${Ht}" role="img" aria-label="Monthly page views for ${esc(c.name)}">
+    <g class="grid">${ticks.map(t => `<line x1="${m.l}" x2="${Wd-m.r}" y1="${y(t)}" y2="${y(t)}"/>`).join("")}</g>
+    <g class="axis">${ticks.map(t => `<text x="${m.l-8}" y="${y(t)+4}" text-anchor="end">${fmtN(t)}</text>`).join("")}
+      ${years.filter((_,j)=>j%step===0).map(([k,i]) => `<text x="${x(i)}" y="${Ht-5}" text-anchor="middle">${k.slice(0,4)}</text>`).join("")}</g>
+    <path d="${area}" fill="var(--chart-fill)"/>
+    <path d="${line}" fill="none" stroke="var(--stamp)" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="${px}" cy="${py}" r="4.5" fill="var(--stamp)" stroke="var(--sheet)" stroke-width="2"/>
+    <text x="${px}" y="${py-10}" text-anchor="${anchor}" fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="12">${fmtMonth(months[c.peakIdx])} · ${fmtN(c.peak)}</text>
+    ${spikeMark}
+    <line id="cross" x1="0" x2="0" y1="${m.t}" y2="${m.t+ih}" stroke="var(--muted)" stroke-dasharray="3 3" visibility="hidden"/>
+    <circle id="dot" r="3.5" fill="var(--ink)" visibility="hidden"/>
+    <rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" id="hit"/>
+  </svg><div class="tip" hidden></div>`;
+  const svg = chartEl.querySelector("svg"), tip = chartEl.querySelector(".tip");
+  const cross = svg.querySelector("#cross"), dot = svg.querySelector("#dot");
+  svg.querySelector("#hit").addEventListener("pointermove", ev => {
+    const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * (Wd / r.width);
+    const i = Math.max(0, Math.min(n - 1, Math.round((sx - m.l) / iw * (n - 1))));
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(c.series[i])); dot.setAttribute("visibility", "visible");
+    tip.hidden = false; tip.textContent = fmtMonth(months[i]) + " · " + fmtFull(c.series[i]);
+    tip.style.left = (x(i) / Wd * r.width) + "px"; tip.style.top = (y(c.series[i]) / Ht * r.height) + "px";
+  });
+  svg.querySelector("#hit").addEventListener("pointerleave", () => { tip.hidden = true; cross.setAttribute("visibility","hidden"); dot.setAttribute("visibility","hidden"); });
+}
+function renderExhibit() {
+  const c = selected;
+  $("ex-name").textContent = c.name;
+  $("ex-meta").innerHTML = `<span class="stamp flat v-${c.verdict}">${VERDICT[c.verdict].stamp}</span>` +
+    `<span>${esc(c.topic)} · ${esc(c.region)}</span><span>Total <b class="num">${fmtFull(c.total)}</b></span>` +
+    (c.peakDay ? `<span>${c.oldTitles ? "Busiest day (current title)" : "Busiest day"} <b class="num">${fmtDay(c.peakDay[0])}</b></span>` : "") +
+    `<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(c.title.replace(/ /g,"_"))}">Wikipedia article</a>`;
+  $("ex-note").textContent = c.oldTitles ? `Includes views under its former title${c.oldTitles.length > 1 ? "s" : ""}: ${c.oldTitles.slice(0,3).join("; ")}${c.oldTitles.length > 3 ? "…" : ""}.` : "Views by people only, from the article’s current title.";
+  const trueish = c.verdict === "documented" || c.verdict === "partly";
+  const L = c.verdict === "satire" ? ["What it claims", "What happened"] : trueish ? ["What’s confirmed", "Limits of the claim"] : ["What believers point to", "What the evidence shows"];
+  let h = `<p class="claim">${c.claim}</p>${c.label_note ? `<p class="note"><b>About this label.</b> ${c.label_note}</p>` : ""}
+    <div class="ev"><span class="label">Where it started · ${esc(c.since)}</span><p>${c.origin}</p></div>
+    <div class="ev for"><span class="label">${L[0]}</span><p>${c.for}</p></div>
+    <div class="ev against"><span class="label">${L[1]}</span><p>${c.against}</p></div>`;
+  if (c.check) h += `<div class="ev check"><span class="label">${c.verdict === "partly" && !c.exposed ? "Bottom line" : "Check it without trusting a government"}</span><p>${c.check}</p></div>`;
+  if (c.exposed) h += `<div class="ev exposed"><span class="label">How it came out · ${c.exposed.year - c.exposed.start || "under 1"} year${c.exposed.year - c.exposed.start > 1 ? "s" : ""} hidden · ${esc(c.exposed.via)}</span><p>${c.exposed.how}</p></div>`;
+  const src = [...(c.sources || []).map(s => [s.label, s.url])];
+  if (c.poll) src.push([`${c.poll.src} poll, ${c.poll.year}`, c.poll.url]);
+  src.push(["Wikipedia article", "https://en.wikipedia.org/wiki/" + encodeURIComponent(c.title.replace(/ /g, "_"))]);
+  h += `<div class="ev srcs"><span class="label">Sources</span><ul>${src.map(([l,u]) => `<li><a href="${u}">${esc(l)}</a></li>`).join("")}</ul></div>`;
+  if (c.poll) h += `<div class="pollbox"><span class="big">${esc(c.poll.label)}</span><p>${esc(c.poll.who)}. <a href="${c.poll.url}">${esc(c.poll.src)}, ${c.poll.year}</a></p></div>`;
+  $("evidence").innerHTML = h;
+  const sp = $("ex-spike");
+  if (c.spike) { sp.hidden = false; sp.innerHTML = `<b>Why ${fmtMonth(c.spike.month)}?</b> ${c.spike.text}${c.spike.url ? ` <a href="${c.spike.url}">Source</a>` : ""}`; }
+  else { sp.hidden = true; sp.innerHTML = ""; }
+  drawChart();
+}
+
+/* ---------- Cards ---------- */
+function spark(c) {
+  const n = c.series.length, W = 300, H = 40, mx = Math.max(c.peak, 1);
+  const x = i => (i / (n - 1)) * W, y = v => H - 3 - (v / mx) * (H - 8);
+  const line = c.series.map((v,i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+    <path d="${line}L${W} ${H-3}L0 ${H-3}Z" fill="var(--chart-fill)"/>
+    <path d="${line}" fill="none" stroke="var(--stamp)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+    <line x1="0" x2="${W}" y1="${H-3}" y2="${H-3}" stroke="var(--rule)" vector-effect="non-scaling-stroke"/></svg>`;
+}
+let filter = "all", sort = "total", shown = 24;
+const SORTS = { total: ["Most read", (a,b)=>b.total-a.total], spike: ["Sharpest spike", (a,b)=>b.spikeRatio-a.spikeRatio],
+                since: ["Oldest first", (a,b)=>a.sinceN-b.sinceN], name: ["A–Z", (a,b)=>a.name.localeCompare(b.name)] };
+const FILTERS = [["all","All"], ...Object.entries(VERDICT).filter(([k]) => count(k)).map(([k,v]) => [k, v.label])];
+$("filters").insertAdjacentHTML("beforeend", FILTERS.map(([k,l]) => `<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l} <span class="num">${k==="all" ? cases.length : count(k)}</span></button>`).join(""));
+$("sorts").insertAdjacentHTML("beforeend", Object.entries(SORTS).map(([k,[l]]) => `<button class="chip" data-s="${k}" aria-pressed="${k===sort}">${l}</button>`).join(""));
+function renderCards() {
+  const q = $("f-q").value.trim().toLowerCase(), tp = $("f-topic").value, rg = $("f-region").value;
+  const all = cases.filter(c => (filter === "all" || c.verdict === filter) && (!tp || c.topic === tp) && (!rg || c.region === rg) &&
+    (!q || (c.name + " " + c.title + " " + c.claim + " " + c.origin + " " + c.for + " " + c.against + " " + (c.check || "")).toLowerCase().includes(q))).sort(SORTS[sort][1]);
+  const list = all.slice(0, shown);
+  $("cards-more").hidden = all.length <= shown; $("cards-more").textContent = `Show all ${all.length} files`;
+  if (!all.length) { $("cards").innerHTML = `<p class="empty">No files match. Try a shorter word, or set topic and place back to all.</p>`; return; }
+  $("cards").innerHTML = list.map(c => `
+    <article class="card${c === selected ? " active" : ""}" tabindex="0" data-t="${esc(c.title)}" aria-label="Open ${esc(c.name)}">
+      <div class="card-top"><div><h3>${esc(c.name)}</h3><div class="opened">Since ${esc(c.since)}</div></div>
+        <span class="stamp v-${c.verdict}">${VERDICT[c.verdict].stamp}</span></div>
+      <p class="claim">${c.claim}</p>
+      <div class="spark">${spark(c)}</div>
+      <div class="stats"><span>Views <b class="num">${fmtN(c.total)}</b></span>${c.poll ? `<span>Belief <b class="num">${esc(c.poll.label)}</b></span>` : c.exposed ? `<span>Hidden <b class="num">${c.exposed.year - c.exposed.start} yr${c.exposed.year - c.exposed.start === 1 ? "" : "s"}</b></span>` : `<span>Peak <b class="num">${fmtMonth(months[c.peakIdx])}</b></span>`}</div>
+    </article>`).join("");
+}
+$("filters").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.f; shown = 24; document.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); renderCards(); });
+$("sorts").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+  sort = b.dataset.s; document.querySelectorAll("[data-s]").forEach(x => x.setAttribute("aria-pressed", x === b)); renderCards(); });
+function openCase(title) {
+  if (title && byT[title]) { try { history.replaceState(null, "", "#" + slug(byT[title])); } catch (e) {} }
+  selected = cases.find(c => c.title === title); renderExhibit();
+  document.querySelectorAll(".card").forEach(x => x.classList.toggle("active", x.dataset.t === title));
+  const ex = document.querySelector(".exhibit"), top = ex.getBoundingClientRect().top;
+  if (top < 0 || top > innerHeight * 0.6) ex.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}
+$("cards").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openCase(c.dataset.t); });
+$("cards").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("card")) { e.preventDefault(); openCase(e.target.dataset.t); } });
+document.addEventListener("click", e => { const b = e.target.closest(".rowbtn[data-t]"); if (b) openCase(b.dataset.t); });
+
+/* ---------- Secrets timeline ---------- */
+(() => {
+  const list = [...exposedCases].sort((a,b) => a.exposed.start - b.exposed.start);
+  const y0 = Math.floor(Math.min(...list.map(c=>c.exposed.start)) / 10) * 10, y1 = Math.ceil(Math.max(...list.map(c=>c.exposed.year)) / 10) * 10;
+  const pos = y => ((y - y0) / (y1 - y0) * 100).toFixed(2) + "%";
+  const decades = []; for (let d = y0; d <= y1; d += 10) decades.push(d);
+  $("secret-scale").innerHTML = decades.filter((_,i) => i % 2 === 0).map(d => `<span style="left:${pos(d)}">${d}</span>`).join("");
+  $("secret-rows").innerHTML = list.map(c => `
+    <div class="row"><button class="rowbtn" data-t="${esc(c.title)}">${esc(c.name)}</button>
+      <div class="track">${decades.map(d => `<span class="tick" style="left:${pos(d)}"></span>`).join("")}
+        <span class="fill" style="left:${pos(c.exposed.start)};width:calc(${pos(c.exposed.year)} - ${pos(c.exposed.start)} + 3px);background:var(--${c.verdict})"></span></div>
+      <span class="val">${c.exposed.year - c.exposed.start} yr${c.exposed.year - c.exposed.start === 1 ? "" : "s"}</span>
+      <span class="sub">${c.exposed.start}–${c.exposed.year} · ${esc(c.exposed.via)}</span></div>`).join("");
+  const longest = list.reduce((a,b) => (b.exposed.year-b.exposed.start) > (a.exposed.year-a.exposed.start) ? b : a);
+  $("secrets-lede").textContent = `The suspicion that governments rarely admit things holds up. Of the ${exposedCases.length} secrets on this list that came out, only ${w(officialAdmit)} surfaced through an official admission or a routine declassification. The rest were dragged out by leakers, whistleblowers, reporters, researchers and investigators. They also came out eventually: the median secret lasted ${medianHidden} years, and the longest, ${longest.name}, lasted ${longest.exposed.year - longest.exposed.start}. That is the strongest test for the theories still waiting. Real secrets leave traces like documents, defectors and whistleblowers, so a theory with none after many decades is weaker for it. One caution cuts the other way: this list can only include secrets that came out. Any still hidden are missing by definition, so real secrets stay buried longer than these bars suggest.`;
+  const vias = Object.entries(viaCount).sort((a,b)=>b[1]-a[1]);
+  $("secret-stats").innerHTML = `<div class="stat"><span class="big">${medianHidden} yrs</span><span>median time a secret stayed hidden</span></div>` +
+    vias.map(([k,n]) => `<div class="stat"><span class="big">${n}</span><span>${esc(k.toLowerCase())}</span></div>`).join("");
+})();
+
+/* ---------- Polls ---------- */
+(() => {
+  const list = cases.filter(c => c.poll).sort((a,b) => b.poll.pct - a.poll.pct);
+  $("poll-scale").innerHTML = [0,25,50,75,100].map(p => `<span style="left:${p}%">${p}%</span>`).join("");
+  $("poll-rows").innerHTML = list.map(c => {
+    const sub = /Trump supporters|Britons/.test(c.poll.who);
+    return `<div class="row"><button class="rowbtn" data-t="${esc(c.title)}">${esc(c.name)}${sub ? " *" : ""}</button>
+      <div class="track">${[25,50,75].map(p => `<span class="tick" style="left:${p}%"></span>`).join("")}<span class="fill" style="left:0;width:${c.poll.pct}%;background:var(--${c.verdict})"></span></div>
+      <span class="val">${c.poll.pct}%</span>
+      <span class="sub"><a href="${c.poll.url}">${esc(c.poll.src)}, ${c.poll.year}</a> · ${esc(c.poll.who)}</span></div>`;
+  }).join("") + `<p class="note">* Subgroup or non-US population. Bars are coloured by each theory’s verdict. Where a pollster published only “about 1 in 3” or “more than a third”, the bar uses the nearest published figure.</p>`;
+})();
+
+/* ---------- Psychology (GCBS) ---------- */
+(() => {
+  const fcol = Object.fromEntries(G.facets.map((f,i) => [f, `var(--f${i+1})`]));
+  const nice = { "Secret global rulers": "Secret world rulers", "Personal health & safety": "Secret experiments on people" };
+  const fl = f => nice[f] || f;
+  $("gcbs-src").innerHTML = `${esc(G.source)}: <a href="https://openpsychometrics.org/_rawdata/">open raw data</a>, using the 15-item Generic Conspiracist Beliefs Scale (Brotherton, French &amp; Pickering, 2013). Of ${fmtFull(G.n_raw)} responses, ${Object.entries(G.dropped).map(([k,v]) => `${fmtFull(v)} were dropped because they ${k}`).join(", ")}, leaving ${fmtFull(G.n)}. Ticking made-up words on the vocabulary check is a standard sign of careless answering. The sample is people who took a free online quiz, median age ${G.median_age}, so it is not representative of any country. It shows relationships, not national rates.`;
+  $("psy-lede").textContent = `This section uses a real survey of ${fmtFull(G.n)} people who rated 15 general conspiracy statements, plus their age, education, religion and personality. It can’t tell you which theories are true. It can show which beliefs go together and who holds them.`;
+  $("facet-legend").innerHTML = G.facets.map(f => `<span><i style="background:${fcol[f]}"></i>${esc(fl(f))}</span>`).join("");
+  $("item-scale").innerHTML = [0,25,50,75,100].map(p => `<span style="left:${p}%">${p}%</span>`).join("");
+  const items = [...G.items].sort((a,b) => b.agree - a.agree);
+  $("item-rows").innerHTML = items.map(it => `<div class="row"><span class="itemtext${it.q === 15 ? " hl" : ""}"><b>Q${it.q}</b>${esc(it.text)}</span>
+      <div class="track">${[25,50,75].map(p => `<span class="tick" style="left:${p}%"></span>`).join("")}<span class="fill" style="left:0;width:${it.agree}%;background:${fcol[it.facet]}"></span></div>
+      <span class="val">${it.agree.toFixed(0)}%</span></div>`).join("");
+
+  // Heatmap
+  const fc = G.facet_corr;
+  $("heat").innerHTML = `<thead><tr><th></th>${G.facets.map((f,i) => `<th title="${esc(fl(f))}">${String.fromCharCode(65+i)}</th>`).join("")}</tr></thead><tbody>` +
+    G.facets.map((f,i) => `<tr><th>${String.fromCharCode(65+i)} · ${esc(fl(f))}</th>${fc[i].map((r,j) => i === j ? `<td style="color:var(--muted)">–</td>` :
+      `<td style="background:color-mix(in srgb, var(--stamp) ${Math.round(r*70)}%, transparent)">${r.toFixed(2)}</td>`).join("")}</tr>`).join("") + `</tbody>`;
+  let lo = [2,0,0], hi = [-1,0,0];
+  fc.forEach((row,i) => row.forEach((r,j) => { if (i < j) { if (r < lo[0]) lo = [r,i,j]; if (r > hi[0]) hi = [r,i,j]; } }));
+  $("together-text").textContent = `Someone who suspects one kind of conspiracy usually suspects the others. A single underlying tendency explains ${G.first_factor_share}% of the variation in all 15 answers, and every pair of themes is clearly linked. The strongest link is between ${fl(G.facets[hi[1]]).toLowerCase()} and ${fl(G.facets[hi[2]]).toLowerCase()} (${hi[0].toFixed(2)}). The weakest is between ${fl(G.facets[lo[1]]).toLowerCase()} and ${fl(G.facets[lo[2]]).toLowerCase()} (${lo[0].toFixed(2)}).`;
+
+  // Histogram
+  const hist = G.agree_count_hist, hm = Math.max(...hist), HW = 440, HH = 200, pad = { l: 34, r: 8, t: 10, b: 30 };
+  const bw = (HW - pad.l - pad.r) / hist.length, hy = v => pad.t + (HH - pad.t - pad.b) * (1 - v / niceMax(hm));
+  const hticks = [0, .5, 1].map(f => f * niceMax(hm));
+  $("hist").innerHTML = `<svg viewBox="0 0 ${HW} ${HH}" role="img" aria-label="Number of people by how many of 15 statements they agreed with">
+    <g class="grid">${hticks.map(t => `<line x1="${pad.l}" x2="${HW-pad.r}" y1="${hy(t)}" y2="${hy(t)}"/>`).join("")}</g>
+    <g class="axis">${hticks.map(t => `<text x="${pad.l-6}" y="${hy(t)+4}" text-anchor="end">${t}</text>`).join("")}
+    ${hist.map((_,k) => k % 3 === 0 ? `<text x="${pad.l + bw*k + bw/2}" y="${HH-12}" text-anchor="middle">${k}</text>` : "").join("")}
+    <text x="${(HW+pad.l)/2}" y="${HH}" text-anchor="middle">statements agreed with (of 15)</text></g>
+    ${hist.map((v,k) => `<rect x="${(pad.l + bw*k + 1.5).toFixed(1)}" y="${hy(v).toFixed(1)}" width="${(bw-3).toFixed(1)}" height="${(hy(0)-hy(v)).toFixed(1)}" fill="${k === 0 ? "var(--muted)" : "var(--stamp)"}" rx="1.5"><title>${k} statements: ${v} people</title></rect>`).join("")}
+  </svg>`;
+  $("hist-text").textContent = `Belief isn’t split between ‘believers’ and ‘sceptics’. It is a slope. Only ${G.pct_agree_none}% agreed with none of the statements, ${G.pct_agree_any}% agreed with at least one, and ${G.pct_agree_majority}% agreed with most of them (8 or more).`;
+
+  // Group dot plot
+  const groups = Object.entries(G.groups), DW = 440, rowH = 24, gapH = 28;
+  let yy = 6; const rows = [];
+  groups.forEach(([g, list]) => { rows.push({ head: g, y: yy + 12 }); yy += gapH; list.forEach(r => { rows.push({ ...r, y: yy + 11 }); yy += rowH; }); yy += 6; });
+  const DH = yy + 24, lx = 168, rx = DW - 46, smin = 2.2, smax = 3.8, sx = v => lx + (v - smin) / (smax - smin) * (rx - lx);
+  const avg = G.mean_score;
+  $("dots").innerHTML = `<svg viewBox="0 0 ${DW} ${DH}" role="img" aria-label="Average belief score by group">
+    <g class="grid">${[2.5,3,3.5].map(t => `<line x1="${sx(t)}" x2="${sx(t)}" y1="0" y2="${DH-22}"/>`).join("")}</g>
+    <line x1="${sx(avg)}" x2="${sx(avg)}" y1="0" y2="${DH-22}" stroke="var(--stamp)" stroke-dasharray="4 3"/>
+    <g class="axis">${[2.5,3,3.5].map(t => `<text x="${sx(t)}" y="${DH-6}" text-anchor="middle">${t.toFixed(1)}</text>`).join("")}
+      </g><text x="${sx(avg)+4}" y="12" fill="var(--stamp)" font-family="IBM Plex Mono, monospace" font-size="12">average ${avg}</text>
+    ${rows.map(r => r.head ? `<text x="0" y="${r.y}" fill="var(--ink)" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600" font-size="15">${esc(r.head)}</text>` :
+      `<text x="10" y="${r.y+5}" fill="var(--muted)" font-family="IBM Plex Serif, serif" font-size="14">${esc(r.label)}<title>${r.n} people</title></text>
+       <line x1="${sx(Math.max(smin, r.mean-r.ci))}" x2="${sx(Math.min(smax, r.mean+r.ci))}" y1="${r.y}" y2="${r.y}" stroke="var(--muted)" stroke-width="2"/>
+       <circle cx="${sx(r.mean)}" cy="${r.y}" r="4.5" fill="var(--ink)"/>
+       <text x="${DW}" y="${r.y+5}" text-anchor="end" fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="13">${r.mean.toFixed(2)}</text>`).join("")}
+  </svg>`;
+
+  // Traits
+  const T = G.traits, TW = 440, trow = 32, TH = T.length * trow + 30, tlx = 168, trx = TW - 56, tmax = 0.3, tx = v => tlx + (v + tmax) / (2 * tmax) * (trx - tlx);
+  $("traits").innerHTML = `<svg viewBox="0 0 ${TW} ${TH}" role="img" aria-label="Correlation of personality and vocabulary with belief">
+    <g class="grid">${[-0.2,-0.1,0.1,0.2].map(t => `<line x1="${tx(t)}" x2="${tx(t)}" y1="0" y2="${TH-22}"/>`).join("")}</g>
+    <line x1="${tx(0)}" x2="${tx(0)}" y1="0" y2="${TH-22}" stroke="var(--muted)"/>
+    <g class="axis">${[-0.2,-0.1,0,0.1,0.2].map(t => `<text x="${tx(t)}" y="${TH-6}" text-anchor="middle">${t > 0 ? "+" : ""}${t}</text>`).join("")}</g>
+    ${T.map((t,i) => { const y = i * trow + 8, a = tx(Math.min(0,t.r)), b = tx(Math.max(0,t.r));
+      return `<text x="0" y="${y+13}" fill="var(--ink)" font-family="IBM Plex Serif, serif" font-size="14">${esc(t.trait)}</text>
+      <rect x="${a}" y="${y}" width="${Math.max(1.5, b-a)}" height="18" rx="2" fill="${t.r < 0 ? "var(--partly)" : "var(--unresolved)"}"/>
+      <text x="${TW}" y="${y+13}" text-anchor="end" fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="13">${t.r > 0 ? "+" : ""}${t.r.toFixed(2)}</text>`; }).join("")}
+  </svg>`;
+  const vocab = T.find(t => t.trait.startsWith("Vocabulary")), big5 = T.filter(t => !t.trait.startsWith("Vocabulary"));
+  const maxB5 = Math.max(...big5.map(t => Math.abs(t.r)));
+  const edu = G.groups["Education"], rel = G.groups["Religion"];
+  const lowRel = [...rel].sort((a,b)=>a.mean-b.mean)[0], hiRel = [...rel].sort((a,b)=>b.mean-a.mean)[0];
+  $("traits-text").textContent = `The Big Five personality traits barely relate to belief here (none beyond ±${maxB5.toFixed(2)}). Vocabulary does more (${vocab.r.toFixed(2)}): people who knew more of the real words scored a little lower. In the group chart, graduate-degree holders averaged ${edu.at(-1).mean} against ${edu.find(e=>e.label==="High school").mean} for high-school leavers, On religion, ${lowRel.label.toLowerCase()}s scored lowest (${lowRel.mean}) and “${hiRel.label.toLowerCase()}” highest (${hiRel.mean}). All of these are modest average differences. Plenty of people in every group believe, and plenty don’t.`;
+})();
+
+/* ---------- Quiz ---------- */
+(() => {
+  const SCALE = ["Definitely not true", "Probably not true", "Not sure", "Probably true", "Definitely true"];
+  const KEY = "rhi-quiz-v1";
+  let ans = {};
+  try { ans = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { ans = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ans)); } catch (e) {} };
+  $("quiz-n").textContent = fmtFull(G.n);
+  const items = [...G.items].sort((a,b) => a.q - b.q);
+  $("quiz-items").innerHTML = items.map(it => `<li class="qitem"><fieldset><legend><b class="num muted">${it.q}.</b> ${esc(it.text)}</legend>
+    ${SCALE.map((s,k) => `<label for="q${it.q}-${k+1}"><input type="radio" id="q${it.q}-${k+1}" name="q${it.q}" value="${k+1}"${ans[it.q] == k+1 ? " checked" : ""}>${s}</label>`).join("")}
+    </fieldset><div class="after" id="after-${it.q}"></div></li>`).join("");
+  const scores = G.scores, N = scores.length;
+  const facetOf = Object.fromEntries(G.items.map(i => [i.q, i.facet]));
+  const nice = { "Secret global rulers": "Secret world rulers", "Personal health & safety": "Secret experiments on people" };
+  function after(q) {
+    const it = G.items.find(i => i.q === +q), el = $("after-" + q);
+    el.textContent = ans[q] ? `${it.agree.toFixed(0)}% of survey respondents said probably or definitely true.` : "";
+  }
+  function histSvg(mark) {
+    const bins = Array.from({length: 16}, (_,i) => 1 + i*0.25), cnt = bins.map(() => 0);
+    scores.forEach(s => { cnt[Math.min(15, Math.floor((s - 1) / 0.25))]++; });
+    const W = 440, H = 170, pad = { l: 8, r: 8, t: 22, b: 28 }, bw = (W - pad.l - pad.r) / 16, mx = Math.max(...cnt);
+    const y = v => pad.t + (H - pad.t - pad.b) * (1 - v / mx), sx = v => pad.l + (v - 1) / 4 * (W - pad.l - pad.r);
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Distribution of survey respondents' belief scores${mark ? " with your score marked" : ""}">
+      ${cnt.map((v,i) => `<rect x="${(pad.l + i*bw + 1).toFixed(1)}" y="${y(v).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${(y(0)-y(v)).toFixed(1)}" rx="1.5" fill="var(--chart-fill)" stroke="var(--stamp)" stroke-width="0.6"/>`).join("")}
+      <g class="axis">${[1,2,3,4,5].map(v => `<text x="${sx(v)}" y="${H-10}" text-anchor="middle">${v}</text>`).join("")}</g>
+      <text x="${pad.l}" y="${H}" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="11">definitely not true</text>
+      <text x="${W-pad.r}" y="${H}" text-anchor="end" fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="11">definitely true</text>
+      ${mark != null ? `<line x1="${sx(mark)}" x2="${sx(mark)}" y1="${pad.t-6}" y2="${y(0)}" stroke="var(--ink)" stroke-width="2"/><text x="${sx(mark)}" y="${pad.t-10}" text-anchor="${mark > 4.3 ? "end" : mark < 1.7 ? "start" : "middle"}" fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="12">you · ${mark.toFixed(2)}</text>` : ""}
+    </svg>`;
+  }
+  function render() {
+    const done = Object.keys(ans).length;
+    if (done < 15) {
+      $("quiz-result").innerHTML = `<h3>Survey respondents’ scores</h3><p class="muted">Answer all 15 to see where you land (${done} of 15 answered). The chart shows how the ${fmtFull(N)} respondents’ average scores were spread.</p><div id="quiz-hist">${histSvg(null)}</div>`;
+      return;
+    }
+    const mine = items.reduce((a,it) => a + +ans[it.q], 0) / 15;
+    const below = scores.filter(s => s < mine).length, same = scores.filter(s => Math.abs(s - mine) < 1e-9).length;
+    const pct = Math.round((below + same / 2) / N * 100);
+    const fac = G.facets.map(f => { const qs = items.filter(i => i.facet === f); return [f, qs.reduce((a,i) => a + +ans[i.q], 0) / qs.length, G.facet_means[f]]; });
+    $("quiz-result").innerHTML = `<h3>Your result</h3>
+      <div class="statline"><div class="stat"><span class="big">${mine.toFixed(2)}</span><span>your average, from 1 (definitely not true) to 5 (definitely true)</span></div>
+        <div class="stat"><span class="big">${pct}%</span><span>of respondents scored lower than you</span></div></div>
+      <div id="quiz-hist">${histSvg(mine)}</div>
+      <div class="rows">${fac.map(([f, me, them]) => `<div class="row"><span class="rowbtn" style="cursor:default">${esc(nice[f] || f)}</span>
+        <div class="track"><span class="fill" style="left:0;width:${((me-1)/4*100).toFixed(1)}%;background:var(--stamp)"></span>
+        <span style="position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);left:${((them-1)/4*100).toFixed(1)}%" title="respondents' average ${them}"></span></div>
+        <span class="val">${me.toFixed(1)}</span></div>`).join("")}</div>
+      <p class="note">Bars show your score on each theme; the dark tick is the respondents’ average. The comparison group took a free online quiz in 2016 (median age ${G.median_age}), so treat it as a rough yardstick, not a national norm.</p>`;
+  }
+  $("quiz-items").addEventListener("change", e => { const r = e.target; if (r.name && r.name.startsWith("q")) { ans[r.name.slice(1)] = +r.value; save(); after(r.name.slice(1)); render(); } });
+  $("quiz-reset").addEventListener("click", () => { ans = {}; save(); document.querySelectorAll("#quiz-items input").forEach(i => i.checked = false); items.forEach(it => after(it.q)); render(); });
+  items.forEach(it => after(it.q)); render();
+})();
+
+/* ---------- Around the world ---------- */
+(() => {
+  const L = DATA.langs, LANGS = ["en","ar","de","fr","es","ru"];
+  const LN = { en: "English", ar: "Arabic", de: "German", fr: "French", es: "Spanish", ru: "Russian", ur: "Urdu" };
+  const byTitle = Object.fromEntries(cases.map(c => [c.title, c]));
+  const full = Object.keys(L).filter(t => byTitle[t] && LANGS.every(l => L[t][l] && L[t][l].total > 0));
+  const tot = Object.fromEntries(LANGS.map(l => [l, full.reduce((a,t) => a + L[t][l].total, 0)]));
+  const share = (t,l) => L[t][l].total / tot[l] * 100;
+  const gap = t => Math.max(...LANGS.slice(1).map(l => share(t,l) - share(t,"en")));
+  const rows = [...full].sort((a,b) => gap(b) - gap(a)).slice(0, 24).sort((a,b) => share(b,"en") - share(a,"en"));
+  const colMax = Object.fromEntries(LANGS.map(l => [l, Math.max(...rows.map(t => share(t,l)))]));
+  $("world-heat").innerHTML = `<thead><tr><th></th>${LANGS.map(l => `<th>${LN[l]}</th>`).join("")}</tr></thead><tbody>` +
+    rows.map(t => `<tr><th class="rowh"><button class="rowbtn" data-t="${esc(t)}">${esc(byTitle[t].name)}</button></th>${LANGS.map(l => {
+      const s = share(t,l), hot = l !== "en" && s >= 2 && s >= 3 * share(t,"en");
+      return `<td class="${hot ? "hot" : ""}" style="background:color-mix(in srgb, var(--stamp) ${Math.round(Math.sqrt(s / colMax[l]) * 60)}%, transparent)">${s.toFixed(1)}%</td>`; }).join("")}</tr>`).join("") + `</tbody>`;
+  const picks = LANGS.slice(1).map(l => { const best = [...rows].sort((a,b) => (share(b,l) - share(b,"en")) - (share(a,l) - share(a,"en")))[0];
+    return best ? `${LN[l]}: ${byTitle[best].name}, ${share(best,l).toFixed(0)}% against ${share(best,"en").toFixed(0)}% in English` : null; }).filter(Boolean);
+  const gr = "Great Replacement conspiracy theory";
+  $("world-lede").textContent = `The same theories travel very differently. We compared ${full.length} theories that have an article in all six languages. These took the most extra share of reading. ${picks.join(". ")}. Some gaps are close to home. The Dyatlov Pass is in Russia, the Dreyfus affair was a French scandal, and the Great Replacement idea comes from France, where it takes ${share(gr,"fr").toFixed(1)}% of French reading against ${share(gr,"en").toFixed(1)}% in English.`;
+  // Pew
+  const PEW = [["Lebanon", 28], ["Israeli Muslims", 27], ["British Muslims", 17], ["Pakistan", 12], ["Turkey", 9]];
+  $("pew-scale").innerHTML = [0,25,50,75,100].map(p => `<span style="left:${p}%">${p}%</span>`).join("");
+  $("pew-rows").innerHTML = PEW.map(([n,v]) => `<div class="row"><span class="rowbtn" style="cursor:default">${n}</span>
+    <div class="track">${[25,50,75].map(p => `<span class="tick" style="left:${p}%"></span>`).join("")}<span class="fill" style="left:0;width:${v}%;background:var(--partly)"></span></div><span class="val">${v}%</span></div>`).join("");
+  // Urdu
+  const ur = Object.keys(L).filter(t => byTitle[t] && L[t].ur && L[t].ur.total > 0).sort((a,b) => L[b].ur.total - L[a].ur.total);
+  const urMax = Math.max(...ur.map(t => L[t].ur.total));
+  $("urdu-text").textContent = `Of the ${Object.keys(L).length} theories we checked, only ${ur.length} have an Urdu Wikipedia article, and Urdu Wikipedia is small, so these counts are modest. Many Urdu speakers read English Wikipedia instead.`;
+  $("urdu-rows").innerHTML = ur.map(t => `<div class="row"><button class="rowbtn" data-t="${esc(t)}">${esc(byTitle[t].name)}</button>
+    <div class="track"><span class="fill" style="left:0;width:${(L[t].ur.total / urMax * 100).toFixed(1)}%;background:var(--stamp)"></span></div><span class="val">${fmtN(L[t].ur.total)}</span></div>`).join("");
+})();
+
+/* ===== Added in v4 ===== */
+const byT = Object.fromEntries(cases.map(c => [c.title, c]));
+const linkCase = (t, label) => byT[t] ? `<button class="linkish" data-open="${esc(t)}">${esc(label || byT[t].name)}</button>` : esc(label || t);
+document.addEventListener("click", e => { const b = e.target.closest("[data-open]"); if (b) openCase(b.dataset.open); });
+
+/* ---------- Real or invented? ---------- */
+(() => {
+  const R = DATA.game, KEY = "rhi-game-v1", N = 10;
+  let deck, at, marks, pick = null, best = 0;
+  try { best = +localStorage.getItem(KEY) || 0; } catch (e) {}
+  const el = $("game");
+  const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  function start(first) {
+    const real = mix(R.filter(x => x.real)), fake = mix(R.filter(x => !x.real)), k = 4 + Math.floor(Math.random() * 3);
+    deck = mix([...real.slice(0, k), ...fake.slice(0, N - k)]);
+    if (first) { const i = R.findIndex(x => x.t === "Phoebus cartel"); deck = [R[i], ...deck.filter(x => x !== R[i])].slice(0, N); }
+    at = 0; marks = []; pick = null; draw();
+  }
+  function draw(focus) {
+    const pips = deck.map((_, i) => `<i class="${i < marks.length ? (marks[i] ? "ok" : "no") : i === at ? "now" : ""}"></i>`).join("");
+    if (at >= N) {
+      const s = marks.filter(Boolean).length, foolReal = deck.filter((x, i) => x.real && !marks[i]).length, foolFake = deck.filter((x, i) => !x.real && !marks[i]).length;
+      if (s > best) { best = s; try { localStorage.setItem(KEY, best); } catch (e) {} }
+      const say = s === N ? "A perfect round." : foolReal > foolFake ? "You doubted more real plots than you fell for invented ones." : foolFake > foolReal ? "You believed more invented plots than you doubted real ones." : "Your mistakes were split evenly between doubting real plots and believing invented ones.";
+      el.innerHTML = `<div class="top"><span>Finished</span><span class="pips" aria-hidden="true">${pips}</span></div>
+        <div class="q" tabindex="-1">${s} out of ${N}.</div>
+        <div class="reveal"><p>${say} Guessing at random gets about 5. Your best so far is ${best}.</p><p>${deck.map((x, i) => marks[i] ? "" : linkCase(x.t)).filter(Boolean).length ? "Files that caught you out: " + deck.map((x, i) => marks[i] ? "" : linkCase(x.t)).filter(Boolean).join(", ") + "." : ""}</p></div>
+        <div class="acts"><button class="btn solid" data-g="again" type="button">Play another ten</button></div>`;
+    } else {
+      const x = deck[at], c = byT[x.t];
+      el.innerHTML = `<div class="top"><span>Question ${at + 1} of ${N}</span><span class="pips" aria-hidden="true">${pips}</span></div>
+        <p class="q" style="margin:0">${esc(x.q)}</p>` + (pick === null
+        ? `<div class="acts"><button class="btn" data-g="1" type="button">It really happened</button><button class="btn" data-g="0" type="button">Invented or unsupported</button></div>`
+        : `<div class="reveal" role="status"><b class="v v-${c.verdict}">${pick === x.real ? "Correct." : "Not this time."} ${x.real ? "It really happened." : c.verdict === "fabricated" ? "Someone made it up." : "There’s no good evidence for it."}</b><p>${x.a}</p></div>
+          <div class="acts"><button class="btn solid" data-g="next" type="button">${at + 1 < N ? "Next" : "See my score"}</button>${linkCase(x.t, "Open the file: " + c.name)}</div>`);
+    }
+    if (focus) { const f = el.querySelector(".btn"); if (f) f.focus({ preventScroll: true }); }
+  }
+  el.addEventListener("click", e => { const b = e.target.closest("[data-g]"); if (!b) return; const g = b.dataset.g;
+    if (g === "again") return start();
+    if (g === "next") { at++; pick = null; return draw(true); }
+    pick = g === "1"; marks.push(pick === deck[at].real); draw(true); });
+  start(true);
+})();
+
+/* ---------- Timeline ---------- */
+(() => {
+  const col = y => y < 1800 ? "pre-1800" : y < 1900 ? "1800s" : Math.floor(y / 10) * 10 + "s";
+  const cols = ["pre-1800", "1800s"]; for (let d = 1900; d <= 2020; d += 10) cols.push(d + "s");
+  const order = Object.keys(VERDICT);
+  $("tl").innerHTML = cols.map(k => { const L = cases.filter(c => col(c.sinceN) === k).sort((a,b) => order.indexOf(a.verdict) - order.indexOf(b.verdict));
+    return `<div class="col"><span class="lab">${k.replace("pre-1800", "Before").replace(/^(19|20)(\d0s)$/, (m, a, b) => b === "00s" ? m : "’" + b)}</span>${L.map(c => `<button class="sq" type="button" style="--c:var(--${c.verdict})" data-open="${esc(c.title)}" aria-label="${esc(c.name)}, ${esc(c.since)}, ${VERDICT[c.verdict].label}"></button>`).join("")}</div>`; }).join("");
+  $("tl-legend").innerHTML = order.map(k => `<span><i style="background:var(--${k})"></i>${VERDICT[k].label} (${count(k)})</span>`).join("");
+  const show = e => { const b = e.target.closest(".sq"); if (b) { const c = byT[b.dataset.open]; $("tl-name").textContent = `${c.name}, ${c.since}`; } };
+  $("tl").addEventListener("pointerover", show); $("tl").addEventListener("focusin", show);
+})();
+
+/* ---------- Leak calculator (Grimes 2016, constant population) ---------- */
+(() => {
+  const P = { low: 4.09e-6, high: 2.45e-4 };
+  const PRE = [
+    { n: 411000, y: 57, l: "Faked Moon landings", t: "This is the paper’s own estimate: about 411,000 people worked for NASA at the peak, and they would have kept quiet since 1969. The model expects a leak within four years." },
+    { n: 10000, y: 35, l: "Bletchley Park", t: "The model says a leak was likely. In reality around 10,000 people kept the secret from the public for about 35 years, which shows the model’s limits: people keep quiet better when they believe in the cause." },
+    { n: 130000, y: 3, l: "Manhattan Project", t: "The public learned nothing in three years. But Soviet spies did get the secret out, so in that sense it leaked." },
+    { n: 50, y: 50, l: "Fifty people, fifty years", t: "Small groups barely register. This is why ‘someone would have talked’ is a weak argument against a small plot." },
+  ];
+  const n = $("calc-n"), y = $("calc-y"), p = $("calc-p"), nice = v => { const m = Math.pow(10, Math.floor(Math.log10(v)) - 1); return Math.round(v / Math.max(1, m)) * Math.max(1, m); };
+  let N = 411000, note = PRE[0].t;
+  const phi = () => 1 - Math.pow(1 - P[p.value], N), L = t => 1 - Math.exp(-t * phi());
+  $("calc-pre").innerHTML = PRE.map((x, i) => `<button class="chip" type="button" data-p="${i}">${x.l}</button>`).join("");
+  function draw() {
+    const Y = +y.value, r = L(Y) * 100, t95 = Math.log(20) / phi();
+    $("calc-no").textContent = N.toLocaleString("en-US") + (N === 1 ? " person" : " people"); $("calc-yo").textContent = Y + (Y === 1 ? " year" : " years");
+    $("calc-out").textContent = r > 99.9 ? "over 99.9%" : r < 0.1 ? "under 0.1%" : r.toFixed(r < 10 ? 1 : 0) + "%";
+    $("calc-say").textContent = `chance that at least one person has leaked it after ${Y} year${Y === 1 ? "" : "s"}. A leak becomes near certain (95%) after ${t95 < 1 ? "less than a year" : t95 > 5000 ? "thousands of years" : "about " + (t95 < 10 ? t95.toFixed(1) : Math.round(t95).toLocaleString("en-US")) + " years"}.`;
+    $("calc-note").textContent = note || "";
+    const s = $("leak"), W = s.clientWidth || 500, H = 220, l = 44, b = 26, X = t => l + t / 100 * (W - l - 8), yy = v => 8 + (1 - v) * (H - b - 8);
+    s.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const pts = Array.from({ length: 101 }, (_, t) => [X(t), yy(L(t))]);
+    s.innerHTML = `<g class="grid">${[0, .5, 1].map(v => `<line x1="${l}" x2="${W - 8}" y1="${yy(v)}" y2="${yy(v)}"/>`).join("")}</g>
+      <g class="axis">${[0, .5, 1].map(v => `<text x="${l - 8}" y="${yy(v) + 4}" text-anchor="end">${v * 100}%</text>`).join("")}${[0, 25, 50, 75, 100].map(t => `<text x="${X(t)}" y="${H - 6}" text-anchor="${t === 100 ? "end" : t ? "middle" : "start"}">${t ? t : "start"}${t === 100 ? " yrs" : ""}</text>`).join("")}</g>
+      <path d="M${pts.map(q => q.map(v => v.toFixed(1)).join(" ")).join("L")}L${X(100)} ${yy(0)}L${X(0)} ${yy(0)}Z" fill="var(--chart-fill)"/>
+      <path d="M${pts.map(q => q.map(v => v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="var(--stamp)" stroke-width="2.5"/>
+      <circle cx="${X(Y)}" cy="${yy(L(Y))}" r="6" fill="var(--ink)"/>`;
+  }
+  n.addEventListener("input", () => { N = nice(Math.pow(10, +n.value)); note = ""; draw(); });
+  y.addEventListener("input", () => { note = ""; draw(); }); p.addEventListener("change", () => { note = ""; draw(); });
+  $("calc-pre").addEventListener("click", e => { const q = e.target.closest("[data-p]"); if (!q) return; const x = PRE[+q.dataset.p]; N = x.n; n.value = Math.log10(x.n); y.value = x.y; p.value = "low"; note = x.t; draw(); });
+  draw(); const ro = new ResizeObserver(() => draw()); ro.observe($("calc-pre"));
+})();
+
+/* ---------- Family tree ---------- */
+$("tree").innerHTML = DATA.tree.map(f => `<div class="line-h"><h3>${esc(f.h)}</h3><div class="chain">${f.n.map(t => `<button class="node" type="button" data-open="${esc(t)}" style="--c:var(--${byT[t].verdict})">${esc(byT[t].name)}<small>${esc(byT[t].since)}</small></button>`).join(`<span class="arr" aria-hidden="true">→</span>`)}</div><p>${f.p}</p></div>`).join("");
+
+/* ---------- Research charts ---------- */
+(() => {
+  const S = DATA.research, W = 340, H = 190, l = 36, b = 26, t = 10, y = v => t + (1 - v / 100) * (H - t - b);
+  const frame = (ticks, lab, un) => `<g class="grid">${[0, 50, 100].map(v => `<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}"/>`).join("")}</g><g class="axis">${[0, 50, 100].map(v => `<text x="${l - 6}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`).join("")}${ticks.map(([x, s]) => `<text x="${x}" y="${H - 8}" text-anchor="middle">${s}</text>`).join("")}</g>`;
+  const cx = d => l + d / 14 * (W - l - 10), path = a => "M" + a.slice(0, 15).map((v, d) => cx(d).toFixed(1) + " " + y(v).toFixed(1)).join("L");
+  $("st-fade").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Share of extra attention left by day after the peak">${frame([[cx(0), "peak"], [cx(7), "7 days"], [cx(13.2), "14"]])}
+    <path d="${path(S.curve.false.median)}" fill="none" stroke="var(--noevidence)" stroke-width="2.5"/><path d="${path(S.curve.true.median)}" fill="none" stroke="var(--documented)" stroke-width="2.5"/>
+    <text x="${cx(1.7)}" y="${y(52)}" fill="var(--noevidence)" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600" font-size="14">no evidence</text><text x="${l + 4}" y="${y(6)}" fill="var(--documented)" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600" font-size="14">true</text></svg>`;
+  const ys = S.survival, sx = v => l + v / 60 * (W - l - 10); let d = `M${sx(0)} ${y(100)}`;
+  for (let k = 0; k <= 60; k++) { const v = ys.filter(q => q > k).length / ys.length * 100; d += `H${sx(k).toFixed(1)}V${y(v).toFixed(1)}`; }
+  $("st-surv").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Share of pre-1990 secrets still hidden by years since they began">${frame([[sx(0), "0"], [sx(20), "20 yrs"], [sx(40), "40"], [sx(59), "60"]])}<path d="${d}V${y(0)}H${sx(0)}Z" fill="var(--chart-fill)"/><path d="${d}" fill="none" stroke="var(--stamp)" stroke-width="2.5"/></svg>`;
+  const D = Object.entries(S.lags).map(([k, v]) => [+k, v]).sort((a, c) => a[0] - c[0]), mx = Math.max(...D.map(q => q[1])), bw = W / D.length;
+  $("st-lag").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Days between the English peak and the peak in another language">${D.map(([k, v], i) => { const h = v / mx * (H - 50); return `<rect x="${i * bw + 1.5}" y="${H - b - h}" width="${bw - 3}" height="${h}" fill="${k ? "var(--partly)" : "var(--stamp)"}"/>`; }).join("")}<g class="axis"><text x="0" y="${H - 8}">10 days before</text><text x="${W / 2}" y="${H - 8}" text-anchor="middle">same day</text><text x="${W}" y="${H - 8}" text-anchor="end">10 after</text></g></svg>`;
+  const bars = (id, rows, max, f) => $(id).innerHTML = rows.map(([s, v, c]) => `<div class="sbar"><span>${s}</span><span><i style="width:${v / max * 100}%;${c ? "background:var(--" + c + ")" : ""}"></i></span><span>${f(v)}</span></div>`).join("");
+  const o = S.offset; bars("st-news", [["News peaked first", o.news_first / o.n * 100, "partly"], ["Same day", o.same_day / o.n * 100], ["News peaked after", o.news_after / o.n * 100, "partly"]], 50, v => Math.round(v) + "%");
+  const f = S.fact; bars("st-fact", [["No fact-check", (f.n - f.d30) / f.n * 100, "noevidence"], ["Within 30 days", f.d30 / f.n * 100], ["Within 3 days", f.d3 / f.n * 100, "documented"]], 100, v => Math.round(v) + "%");
+  const cf = S.coef, m = .6; $("st-who").innerHTML = cf.map(([s, v]) => `<div class="sbar"><span>${s}</span><span style="position:relative;height:18px;display:block"><i style="position:absolute;left:${v < 0 ? 50 + v / m * 50 : 50}%;width:${Math.abs(v) / m * 50}%;background:var(--${v < 0 ? "partly" : "unresolved"})"></i></span><span>${v > 0 ? "+" : "−"}${Math.abs(v).toFixed(2)}</span></div>`).join("");
+})();
+
+/* ---------- Finder, random file, links to a file ---------- */
+const slug = c => "file-" + c.name.normalize("NFD").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+(() => {
+  const opt = (id, k, all) => { const v = [...new Set(cases.map(c => c[k]))].sort(); $(id).innerHTML = `<option value="">${all}</option>` + v.map(x => `<option>${esc(x)}</option>`).join(""); $(id).addEventListener("change", () => { shown = 24; renderCards(); }); };
+  opt("f-topic", "topic", "All topics"); opt("f-region", "region", "All places");
+  $("f-q").addEventListener("input", () => { shown = 24; renderCards(); });
+  $("f-rand").addEventListener("click", () => openCase(cases[Math.floor(Math.random() * cases.length)].title));
+  $("cards-more").addEventListener("click", () => { shown = 999; renderCards(); });
+  const go = () => { const c = cases.find(x => "#" + slug(x) === location.hash); if (c && c !== selected) openCase(c.title); };
+  addEventListener("hashchange", go); addEventListener("load", go);
+})();
+
+renderCards(); renderExhibit();
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawChart, 120); });
+</script>

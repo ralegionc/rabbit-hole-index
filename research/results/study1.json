@@ -1,0 +1,134 @@
+{
+ "n": 1659,
+ "r2": 0.174,
+ "adj_r2": 0.165,
+ "note": "OLS, HC3 robust SEs. Outcome = mean of 15 GCBS items (1-5). Numeric predictors standardised (per 1 SD). Reference groups: high school, agnostic, male, voted, native English speaker.",
+ "terms": [
+  {
+   "term": "Education: 1 Less than high school",
+   "b": -0.237,
+   "lo": -0.376,
+   "hi": -0.099,
+   "p": 0.0007964264980182813
+  },
+  {
+   "term": "Education: 3 University",
+   "b": -0.178,
+   "lo": -0.298,
+   "hi": -0.058,
+   "p": 0.0036822930809924646
+  },
+  {
+   "term": "Education: 4 Graduate",
+   "b": -0.392,
+   "lo": -0.559,
+   "hi": -0.225,
+   "p": 4.219469532338634e-06
+  },
+  {
+   "term": "Religion: Atheist",
+   "b": -0.303,
+   "lo": -0.425,
+   "hi": -0.181,
+   "p": 1.0337351386958299e-06
+  },
+  {
+   "term": "Religion: Christian",
+   "b": 0.144,
+   "lo": 0.015,
+   "hi": 0.273,
+   "p": 0.028518293149148832
+  },
+  {
+   "term": "Religion: Muslim",
+   "b": 0.317,
+   "lo": -0.049,
+   "hi": 0.683,
+   "p": 0.08982479178877749
+  },
+  {
+   "term": "Religion: Other",
+   "b": 0.553,
+   "lo": 0.396,
+   "hi": 0.71,
+   "p": 5.048590671454673e-12
+  },
+  {
+   "term": "Gender: Female",
+   "b": 0.13,
+   "lo": 0.029,
+   "hi": 0.232,
+   "p": 0.011728685035644967
+  },
+  {
+   "term": "Gender: Other",
+   "b": 0.173,
+   "lo": -0.026,
+   "hi": 0.372,
+   "p": 0.08861305762235407
+  },
+  {
+   "term": "Voted: No",
+   "b": 0.128,
+   "lo": 0.025,
+   "hi": 0.231,
+   "p": 0.014564259542382914
+  },
+  {
+   "term": "English native: No",
+   "b": -0.068,
+   "lo": -0.179,
+   "hi": 0.043,
+   "p": 0.23251283673265266
+  },
+  {
+   "term": "age",
+   "b": 0.16,
+   "lo": 0.099,
+   "hi": 0.221,
+   "p": 2.7734168175394845e-07
+  },
+  {
+   "term": "vocab",
+   "b": -0.217,
+   "lo": -0.269,
+   "hi": -0.166,
+   "p": 1.2486405637180555e-16
+  },
+  {
+   "term": "extraversion",
+   "b": 0.021,
+   "lo": -0.026,
+   "hi": 0.069,
+   "p": 0.37818760770704163
+  },
+  {
+   "term": "agreeableness",
+   "b": -0.096,
+   "lo": -0.145,
+   "hi": -0.047,
+   "p": 0.00013325721581389956
+  },
+  {
+   "term": "conscientiousness",
+   "b": 0.019,
+   "lo": -0.029,
+   "hi": 0.067,
+   "p": 0.43724945470563537
+  },
+  {
+   "term": "stability",
+   "b": -0.068,
+   "lo": -0.119,
+   "hi": -0.017,
+   "p": 0.009070364132616627
+  },
+  {
+   "term": "openness",
+   "b": 0.11,
+   "lo": 0.062,
+   "hi": 0.158,
+   "p": 5.944863024983979e-06
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "by_language": {
+  "ar": {
+   "checked": 38,
+   "lag": {
+    "0": 25,
+    "1": 0,
+    "2": 0,
+    "3": 1
+   },
+   "none": 12,
+   "before": 1
+  },
+  "de": {
+   "checked": 64,
+   "lag": {
+    "0": 48,
+    "1": 1,
+    "2": 1,
+    "3": 0
+   },
+   "none": 14,
+   "before": 1
+  },
+  "fr": {
+   "checked": 61,
+   "lag": {
+    "0": 38,
+    "1": 3,
+    "2": 1,
+    "3": 0
+   },
+   "none": 19,
+   "before": 3
+  },
+  "es": {
+   "checked": 48,
+   "lag": {
+    "0": 31,
+    "1": 0,
+    "2": 0,
+    "3": 1
+   },
+   "none": 16,
+   "before": 3
+  },
+  "ru": {
+   "checked": 52,
+   "lag": {
+    "0": 34,
+    "1": 0,
+    "2": 2,
+    "3": 1
+   },
+   "none": 15,
+   "before": 0
+  }
+ },
+ "total": {
+  "checked": 263,
+  "same_month": 176,
+  "later_1_3": 11,
+  "none": 76,
+  "only_before": 8
+ },
+ "chance_rate_pct_any_month": {
+  "ar": 7.3,
+  "de": 5.8,
+  "fr": 6.5,
+  "es": 5.2,
+  "ru": 5.2
+ }
+}
